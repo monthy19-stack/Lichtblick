@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-11-28"
+    "updated_at": "2026-11-29"
   },
   "current": {
-    "date": "2026-11-28",
-    "headline": "Neues Gelpflaster bekämpft resistente Wundkeime mit Viren und Milchsäurebakterien",
-    "summary": "Ein Team der Schweizer Forschungsanstalt Empa hat ein Gelpflaster entwickelt, das gefährliche, gegen viele Antibiotika resistente Wundkeime angreift. Es kombiniert Bakteriophagen – Viren, die gezielt Bakterien abtöten – mit probiotischen Milchsäurebakterien, die verhindern, dass die Erreger schützende Biofilme bilden. In Versuchen mit Bakterienkulturen und einem menschlichen Hautwundenmodell bekämpfte das Gel den Keim Pseudomonas aeruginosa innerhalb von 24 Stunden. Bis die Methode bei Patientinnen und Patienten eingesetzt werden kann, sind noch weitere Untersuchungen nötig.",
-    "why_positive": "Antibiotikaresistente Keime gehören zu den großen Gesundheitsgefahren unserer Zeit – ein Ansatz, der ohne Antibiotika auskommt, eröffnet neue Hoffnung für Menschen mit schweren Wundinfektionen.",
-    "category": "Gesundheit",
-    "category_key": "gesundheit",
+    "date": "2026-11-29",
+    "headline": "Gesellige Delfine leben länger: 40 Jahre Beobachtung in Australiens Shark Bay",
+    "summary": "Eine australische Langzeitstudie hat Daten von 457 frei lebenden Indopazifischen Großen Tümmlern ausgewertet, die fast 40 Jahre lang in der Shark Bay beobachtet wurden. Die Tiere leben in stabilen Gruppen von vier bis acht Individuen, die im Lauf des Lebens zunächst wachsen und im Alter wieder kleiner werden. Welche Gruppengröße ein Delfin bevorzugt, lässt sich auch aus seiner Persönlichkeit vorhersagen. Am längsten leben Tiere mit geselliger Persönlichkeit, die sozial bleiben und in stabilen Gruppen unterwegs sind – das älteste wurde zuletzt mit 52 Jahren gesichtet. Die Studie der University of Queensland ist in der Fachzeitschrift PLOS Biology erschienen.",
+    "why_positive": "Die jahrzehntelange Geduld der Forschenden zahlt sich aus: Sie zeigt, wie wertvoll Gemeinschaft für ein langes Leben ist – und das nicht nur bei uns Menschen.",
+    "category": "Tiere & Natur",
+    "category_key": "tiere",
     "source_name": "science.orf.at",
-    "source_url": "https://science.orf.at/stories/3238379/",
-    "published_at": "2026-11-26",
-    "added_at": "2026-11-28"
+    "source_url": "https://science.orf.at/stories/3238302/",
+    "published_at": "2026-11-27",
+    "added_at": "2026-11-29"
   },
   "archive": [
+    {
+      "date": "2026-11-28",
+      "headline": "Neues Gelpflaster bekämpft resistente Wundkeime mit Viren und Milchsäurebakterien",
+      "summary": "Ein Team der Schweizer Forschungsanstalt Empa hat ein Gelpflaster entwickelt, das gefährliche, gegen viele Antibiotika resistente Wundkeime angreift. Es kombiniert Bakteriophagen – Viren, die gezielt Bakterien abtöten – mit probiotischen Milchsäurebakterien, die verhindern, dass die Erreger schützende Biofilme bilden. In Versuchen mit Bakterienkulturen und einem menschlichen Hautwundenmodell bekämpfte das Gel den Keim Pseudomonas aeruginosa innerhalb von 24 Stunden. Bis die Methode bei Patientinnen und Patienten eingesetzt werden kann, sind noch weitere Untersuchungen nötig.",
+      "why_positive": "Antibiotikaresistente Keime gehören zu den großen Gesundheitsgefahren unserer Zeit – ein Ansatz, der ohne Antibiotika auskommt, eröffnet neue Hoffnung für Menschen mit schweren Wundinfektionen.",
+      "category": "Gesundheit",
+      "category_key": "gesundheit",
+      "source_name": "science.orf.at",
+      "source_url": "https://science.orf.at/stories/3238379/",
+      "published_at": "2026-11-26",
+      "added_at": "2026-11-28"
+    },
     {
       "date": "2026-11-27",
       "headline": "Schweizer Kabarettistin Patti Basler erhält den Deutschen Kleinkunstpreis 2027",
