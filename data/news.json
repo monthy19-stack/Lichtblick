@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-11-29"
+    "updated_at": "2026-11-30"
   },
   "current": {
-    "date": "2026-11-29",
-    "headline": "Gesellige Delfine leben länger: 40 Jahre Beobachtung in Australiens Shark Bay",
-    "summary": "Eine australische Langzeitstudie hat Daten von 457 frei lebenden Indopazifischen Großen Tümmlern ausgewertet, die fast 40 Jahre lang in der Shark Bay beobachtet wurden. Die Tiere leben in stabilen Gruppen von vier bis acht Individuen, die im Lauf des Lebens zunächst wachsen und im Alter wieder kleiner werden. Welche Gruppengröße ein Delfin bevorzugt, lässt sich auch aus seiner Persönlichkeit vorhersagen. Am längsten leben Tiere mit geselliger Persönlichkeit, die sozial bleiben und in stabilen Gruppen unterwegs sind – das älteste wurde zuletzt mit 52 Jahren gesichtet. Die Studie der University of Queensland ist in der Fachzeitschrift PLOS Biology erschienen.",
-    "why_positive": "Die jahrzehntelange Geduld der Forschenden zahlt sich aus: Sie zeigt, wie wertvoll Gemeinschaft für ein langes Leben ist – und das nicht nur bei uns Menschen.",
-    "category": "Tiere & Natur",
-    "category_key": "tiere",
-    "source_name": "science.orf.at",
-    "source_url": "https://science.orf.at/stories/3238302/",
-    "published_at": "2026-11-27",
-    "added_at": "2026-11-29"
+    "date": "2026-11-30",
+    "headline": "Nach vier zweiten Plätzen: Susanne Kreher feiert ersten Skeleton-Weltcupsieg",
+    "summary": "Die Olympia-Zweite Susanne Kreher hat in Altenberg den ersten Weltcupsieg ihrer Skeleton-Karriere gefeiert. Die 27-Jährige gewann mit 0,48 Sekunden Vorsprung vor Junioren-Weltmeisterin Viktoria Hansova, die bei ihrem Weltcup-Debüt gleich aufs Podest fuhr; Corinna Leipold wurde Dritte – ein komplett deutsches Podium. Auf ihrer Heimbahn war Kreher zuvor viermal in Folge Zweite geworden. Der Sieg kam trotz schwieriger Vorbereitung: Nach einer Verletzung am Sitzbein konnte sie den Schlitten lange nicht anschieben und hat nach eigenen Worten zwei Monate Trainingsrückstand.",
+    "why_positive": "Nach vielen Silbermedaillen und einer Verletzung zahlt sich Krehers Durchhaltevermögen endlich mit Gold aus – und mit Viktoria Hansova steht direkt ein junges Talent neben ihr auf dem Podest.",
+    "category": "Sport",
+    "category_key": "sport",
+    "source_name": "zdfheute.de",
+    "source_url": "https://www.zdfheute.de/sport/wintersport/skeleton-weltcup-sieg-susanne-kreher-100.html",
+    "published_at": "2026-11-28",
+    "added_at": "2026-11-30"
   },
   "archive": [
+    {
+      "date": "2026-11-29",
+      "headline": "Gesellige Delfine leben länger: 40 Jahre Beobachtung in Australiens Shark Bay",
+      "summary": "Eine australische Langzeitstudie hat Daten von 457 frei lebenden Indopazifischen Großen Tümmlern ausgewertet, die fast 40 Jahre lang in der Shark Bay beobachtet wurden. Die Tiere leben in stabilen Gruppen von vier bis acht Individuen, die im Lauf des Lebens zunächst wachsen und im Alter wieder kleiner werden. Welche Gruppengröße ein Delfin bevorzugt, lässt sich auch aus seiner Persönlichkeit vorhersagen. Am längsten leben Tiere mit geselliger Persönlichkeit, die sozial bleiben und in stabilen Gruppen unterwegs sind – das älteste wurde zuletzt mit 52 Jahren gesichtet. Die Studie der University of Queensland ist in der Fachzeitschrift PLOS Biology erschienen.",
+      "why_positive": "Die jahrzehntelange Geduld der Forschenden zahlt sich aus: Sie zeigt, wie wertvoll Gemeinschaft für ein langes Leben ist – und das nicht nur bei uns Menschen.",
+      "category": "Tiere & Natur",
+      "category_key": "tiere",
+      "source_name": "science.orf.at",
+      "source_url": "https://science.orf.at/stories/3238302/",
+      "published_at": "2026-11-27",
+      "added_at": "2026-11-29"
+    },
     {
       "date": "2026-11-28",
       "headline": "Neues Gelpflaster bekämpft resistente Wundkeime mit Viren und Milchsäurebakterien",
