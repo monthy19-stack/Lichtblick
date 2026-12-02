@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-01"
+    "updated_at": "2026-12-02"
   },
   "current": {
-    "date": "2026-12-01",
-    "headline": "Weltgrößte Wildbrücke bei Los Angeles öffnet: Neuer Weg für Pumas über die Autobahn",
-    "summary": "Nahe Los Angeles wird am 2. Dezember das „Wallis Annenberg Wildlife Crossing“ offiziell eröffnet – nach Angaben der Betreiber die größte Wildbrücke der Welt. Die 380 Meter lange und über 50 Meter breite Grünbrücke überspannt den bis zu zehnspurigen US-101-Highway und eine Landstraße; Erdwälle und Lärmschutzwände dämpfen Licht und Lärm, über 50 heimische Pflanzenarten wachsen auf fünf Hektar neuem Lebensraum. Bisher waren die Pumas der Santa Monica Mountains durch die Autobahn praktisch eingesperrt, was zu Inzucht und dem Verlust genetischer Vielfalt führte. Das 114 Millionen Dollar teure Projekt wurde von staatlichen Stellen, Privatleuten und Naturschutzverbänden finanziert. Schon vor der Einweihung hielt sich ein Kojote als erstes großes Säugetier auf dem Übergang auf.",
-    "why_positive": "Die Brücke verbindet getrennte Lebensräume wieder und gibt der bedrohten Puma-Population im Küstengebirge eine echte Überlebenschance – ein Vorbild dafür, wie Infrastruktur und Naturschutz zusammengehen können.",
-    "category": "Umwelt & Klima",
-    "category_key": "umwelt",
+    "date": "2026-12-02",
+    "headline": "Neue Wurmart aus der Antarktis-Tiefsee trägt den Namen von Dolly Parton",
+    "summary": "Forschende haben einen Tiefseewurm aus der Antarktis nach der im August verstorbenen Countrysängerin Dolly Parton benannt: Bathyadmetella dollypartonae. Namensgebend ist seine hell wirkende, haarähnliche „Mähne“. Das rund 14 Millimeter lange Tier aus der Familie der Schuppenwürmer wurde bereits 2008 im Amundsenmeer gesammelt und lagerte seither in Alkohol, erst jetzt wurde es genau untersucht. Laut dem Natural History Museum in London soll der Name Partons Vermächtnis ehren. Die Forscherin Helena Wiklund hofft, ein lebendes Exemplar bei einer Antarktis-Expedition im kommenden Jahr zu sehen.",
+    "why_positive": "Jede neu beschriebene Art erweitert unser Wissen über das kaum erforschte Leben in der Tiefsee – und solche Studien helfen auch zu verstehen, wie sich der Klimawandel auf die westliche Antarktis auswirkt.",
+    "category": "Tiere & Natur",
+    "category_key": "tiere",
     "source_name": "science.orf.at",
-    "source_url": "https://science.orf.at/stories/3238416/",
-    "published_at": "2026-11-30",
-    "added_at": "2026-12-01"
+    "source_url": "https://science.orf.at/stories/3238431/",
+    "published_at": "2026-12-01",
+    "added_at": "2026-12-02"
   },
   "archive": [
+    {
+      "date": "2026-12-01",
+      "headline": "Weltgrößte Wildbrücke bei Los Angeles öffnet: Neuer Weg für Pumas über die Autobahn",
+      "summary": "Nahe Los Angeles wird am 2. Dezember das „Wallis Annenberg Wildlife Crossing“ offiziell eröffnet – nach Angaben der Betreiber die größte Wildbrücke der Welt. Die 380 Meter lange und über 50 Meter breite Grünbrücke überspannt den bis zu zehnspurigen US-101-Highway und eine Landstraße; Erdwälle und Lärmschutzwände dämpfen Licht und Lärm, über 50 heimische Pflanzenarten wachsen auf fünf Hektar neuem Lebensraum. Bisher waren die Pumas der Santa Monica Mountains durch die Autobahn praktisch eingesperrt, was zu Inzucht und dem Verlust genetischer Vielfalt führte. Das 114 Millionen Dollar teure Projekt wurde von staatlichen Stellen, Privatleuten und Naturschutzverbänden finanziert. Schon vor der Einweihung hielt sich ein Kojote als erstes großes Säugetier auf dem Übergang auf.",
+      "why_positive": "Die Brücke verbindet getrennte Lebensräume wieder und gibt der bedrohten Puma-Population im Küstengebirge eine echte Überlebenschance – ein Vorbild dafür, wie Infrastruktur und Naturschutz zusammengehen können.",
+      "category": "Umwelt & Klima",
+      "category_key": "umwelt",
+      "source_name": "science.orf.at",
+      "source_url": "https://science.orf.at/stories/3238416/",
+      "published_at": "2026-11-30",
+      "added_at": "2026-12-01"
+    },
     {
       "date": "2026-11-30",
       "headline": "Nach vier zweiten Plätzen: Susanne Kreher feiert ersten Skeleton-Weltcupsieg",
