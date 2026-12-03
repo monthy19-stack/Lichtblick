@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-02"
+    "updated_at": "2026-12-03"
   },
   "current": {
-    "date": "2026-12-02",
-    "headline": "Neue Wurmart aus der Antarktis-Tiefsee trägt den Namen von Dolly Parton",
-    "summary": "Forschende haben einen Tiefseewurm aus der Antarktis nach der im August verstorbenen Countrysängerin Dolly Parton benannt: Bathyadmetella dollypartonae. Namensgebend ist seine hell wirkende, haarähnliche „Mähne“. Das rund 14 Millimeter lange Tier aus der Familie der Schuppenwürmer wurde bereits 2008 im Amundsenmeer gesammelt und lagerte seither in Alkohol, erst jetzt wurde es genau untersucht. Laut dem Natural History Museum in London soll der Name Partons Vermächtnis ehren. Die Forscherin Helena Wiklund hofft, ein lebendes Exemplar bei einer Antarktis-Expedition im kommenden Jahr zu sehen.",
-    "why_positive": "Jede neu beschriebene Art erweitert unser Wissen über das kaum erforschte Leben in der Tiefsee – und solche Studien helfen auch zu verstehen, wie sich der Klimawandel auf die westliche Antarktis auswirkt.",
-    "category": "Tiere & Natur",
-    "category_key": "tiere",
-    "source_name": "science.orf.at",
-    "source_url": "https://science.orf.at/stories/3238431/",
+    "date": "2026-12-03",
+    "headline": "Kölner HIV-Forschung: Antikörper halten Virus bei Patient seit neun Jahren in Schach",
+    "summary": "Ein Team um den Virologen Florian Klein von der Uniklinik Köln hat breit-neutralisierende Antikörper gegen HIV identifiziert, die viele Virusvarianten am Eindringen in Zellen hindern können. In einer vor fast zehn Jahren begonnenen Studie erhielten HIV-Infizierte eine Kombination dieser Antikörper und setzten danach ihre Medikamente ab. Bei einigen blieb die Viruslast jahrelang unter der Nachweisgrenze – ein Patient kontrolliert das Virus inzwischen seit neun Jahren ohne Medikamente. Die Forschenden vermuten, dass die Antikörper sein Immunsystem angeregt haben. In einer laufenden Zulassungsstudie werden die Antikörper nun mit dem langwirksamen Wirkstoff Lenacapavir kombiniert.",
+    "why_positive": "HIV ist zwar weiterhin nicht heilbar, doch die Kölner Ergebnisse zeigen, dass Betroffene das Virus mit Hilfe einer solchen Behandlung selbst kontrollieren können – ein hoffnungsvoller Schritt in Richtung einer „funktionalen Heilung“ ohne tägliche Medikamente.",
+    "category": "Gesundheit",
+    "category_key": "gesundheit",
+    "source_name": "zdfheute.de",
+    "source_url": "https://www.zdfheute.de/ratgeber/gesundheit/hiv-behandlung-welt-aids-tag-2026-hiv-antikoerper-100.html",
     "published_at": "2026-12-01",
-    "added_at": "2026-12-02"
+    "added_at": "2026-12-03"
   },
   "archive": [
+    {
+      "date": "2026-12-02",
+      "headline": "Neue Wurmart aus der Antarktis-Tiefsee trägt den Namen von Dolly Parton",
+      "summary": "Forschende haben einen Tiefseewurm aus der Antarktis nach der im August verstorbenen Countrysängerin Dolly Parton benannt: Bathyadmetella dollypartonae. Namensgebend ist seine hell wirkende, haarähnliche „Mähne“. Das rund 14 Millimeter lange Tier aus der Familie der Schuppenwürmer wurde bereits 2008 im Amundsenmeer gesammelt und lagerte seither in Alkohol, erst jetzt wurde es genau untersucht. Laut dem Natural History Museum in London soll der Name Partons Vermächtnis ehren. Die Forscherin Helena Wiklund hofft, ein lebendes Exemplar bei einer Antarktis-Expedition im kommenden Jahr zu sehen.",
+      "why_positive": "Jede neu beschriebene Art erweitert unser Wissen über das kaum erforschte Leben in der Tiefsee – und solche Studien helfen auch zu verstehen, wie sich der Klimawandel auf die westliche Antarktis auswirkt.",
+      "category": "Tiere & Natur",
+      "category_key": "tiere",
+      "source_name": "science.orf.at",
+      "source_url": "https://science.orf.at/stories/3238431/",
+      "published_at": "2026-12-01",
+      "added_at": "2026-12-02"
+    },
     {
       "date": "2026-12-01",
       "headline": "Weltgrößte Wildbrücke bei Los Angeles öffnet: Neuer Weg für Pumas über die Autobahn",
