@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-04"
   },
   "current": {
-    "date": "2026-12-03",
-    "headline": "Kölner HIV-Forschung: Antikörper halten Virus bei Patient seit neun Jahren in Schach",
-    "summary": "Ein Team um den Virologen Florian Klein von der Uniklinik Köln hat breit-neutralisierende Antikörper gegen HIV identifiziert, die viele Virusvarianten am Eindringen in Zellen hindern können. In einer vor fast zehn Jahren begonnenen Studie erhielten HIV-Infizierte eine Kombination dieser Antikörper und setzten danach ihre Medikamente ab. Bei einigen blieb die Viruslast jahrelang unter der Nachweisgrenze – ein Patient kontrolliert das Virus inzwischen seit neun Jahren ohne Medikamente. Die Forschenden vermuten, dass die Antikörper sein Immunsystem angeregt haben. In einer laufenden Zulassungsstudie werden die Antikörper nun mit dem langwirksamen Wirkstoff Lenacapavir kombiniert.",
-    "why_positive": "HIV ist zwar weiterhin nicht heilbar, doch die Kölner Ergebnisse zeigen, dass Betroffene das Virus mit Hilfe einer solchen Behandlung selbst kontrollieren können – ein hoffnungsvoller Schritt in Richtung einer „funktionalen Heilung“ ohne tägliche Medikamente.",
-    "category": "Gesundheit",
-    "category_key": "gesundheit",
-    "source_name": "zdfheute.de",
-    "source_url": "https://www.zdfheute.de/ratgeber/gesundheit/hiv-behandlung-welt-aids-tag-2026-hiv-antikoerper-100.html",
-    "published_at": "2026-12-01",
-    "added_at": "2026-12-03"
+    "date": "2026-12-04",
+    "headline": "Barbarafeiern der Steirischen Eisenstraße sind jetzt UNESCO-Kulturerbe",
+    "summary": "Die Barbarafeiern und Bräuche der Bergleute an der Steirischen Eisenstraße sind in die UNESCO-Liste des immateriellen Kulturerbes der Menschheit aufgenommen worden. Die Entscheidung fiel bei der Sitzung des zwischenstaatlichen UNESCO-Komitees im chinesischen Xiamen. Die Feiern zu Ehren der heiligen Barbara, der Schutzpatronin der Bergleute, stehen für eine jahrhundertealte Kultur der Solidarität und gegenseitigen Verantwortung, die aus der gefährlichen Arbeit unter Tage gewachsen ist. Gepflegt wird sie heute von Knappschaften, Berg- und Hüttenleuten, ihren Familien und der Bevölkerung der Bergbauregionen. Es ist das elfte Element Österreichs auf der Liste – und die Auszeichnung fällt mit dem 40-jährigen Bestehen des Vereins Steirische Eisenstraße zusammen.",
+    "why_positive": "Die Anerkennung würdigt eine lebendige Tradition des Zusammenhalts und hilft, sie für kommende Generationen zu bewahren – passend zum heutigen Barbaratag.",
+    "category": "Kultur",
+    "category_key": "kultur",
+    "source_name": "steiermark.orf.at",
+    "source_url": "https://steiermark.orf.at/stories/3381969/",
+    "published_at": "2026-12-02",
+    "added_at": "2026-12-04"
   },
   "archive": [
+    {
+      "date": "2026-12-03",
+      "headline": "Kölner HIV-Forschung: Antikörper halten Virus bei Patient seit neun Jahren in Schach",
+      "summary": "Ein Team um den Virologen Florian Klein von der Uniklinik Köln hat breit-neutralisierende Antikörper gegen HIV identifiziert, die viele Virusvarianten am Eindringen in Zellen hindern können. In einer vor fast zehn Jahren begonnenen Studie erhielten HIV-Infizierte eine Kombination dieser Antikörper und setzten danach ihre Medikamente ab. Bei einigen blieb die Viruslast jahrelang unter der Nachweisgrenze – ein Patient kontrolliert das Virus inzwischen seit neun Jahren ohne Medikamente. Die Forschenden vermuten, dass die Antikörper sein Immunsystem angeregt haben. In einer laufenden Zulassungsstudie werden die Antikörper nun mit dem langwirksamen Wirkstoff Lenacapavir kombiniert.",
+      "why_positive": "HIV ist zwar weiterhin nicht heilbar, doch die Kölner Ergebnisse zeigen, dass Betroffene das Virus mit Hilfe einer solchen Behandlung selbst kontrollieren können – ein hoffnungsvoller Schritt in Richtung einer „funktionalen Heilung“ ohne tägliche Medikamente.",
+      "category": "Gesundheit",
+      "category_key": "gesundheit",
+      "source_name": "zdfheute.de",
+      "source_url": "https://www.zdfheute.de/ratgeber/gesundheit/hiv-behandlung-welt-aids-tag-2026-hiv-antikoerper-100.html",
+      "published_at": "2026-12-01",
+      "added_at": "2026-12-03"
+    },
     {
       "date": "2026-12-02",
       "headline": "Neue Wurmart aus der Antarktis-Tiefsee trägt den Namen von Dolly Parton",
