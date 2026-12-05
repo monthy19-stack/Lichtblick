@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-04"
+    "updated_at": "2026-12-05"
   },
   "current": {
-    "date": "2026-12-04",
-    "headline": "Barbarafeiern der Steirischen Eisenstraße sind jetzt UNESCO-Kulturerbe",
-    "summary": "Die Barbarafeiern und Bräuche der Bergleute an der Steirischen Eisenstraße sind in die UNESCO-Liste des immateriellen Kulturerbes der Menschheit aufgenommen worden. Die Entscheidung fiel bei der Sitzung des zwischenstaatlichen UNESCO-Komitees im chinesischen Xiamen. Die Feiern zu Ehren der heiligen Barbara, der Schutzpatronin der Bergleute, stehen für eine jahrhundertealte Kultur der Solidarität und gegenseitigen Verantwortung, die aus der gefährlichen Arbeit unter Tage gewachsen ist. Gepflegt wird sie heute von Knappschaften, Berg- und Hüttenleuten, ihren Familien und der Bevölkerung der Bergbauregionen. Es ist das elfte Element Österreichs auf der Liste – und die Auszeichnung fällt mit dem 40-jährigen Bestehen des Vereins Steirische Eisenstraße zusammen.",
-    "why_positive": "Die Anerkennung würdigt eine lebendige Tradition des Zusammenhalts und hilft, sie für kommende Generationen zu bewahren – passend zum heutigen Barbaratag.",
-    "category": "Kultur",
-    "category_key": "kultur",
-    "source_name": "steiermark.orf.at",
-    "source_url": "https://steiermark.orf.at/stories/3381969/",
-    "published_at": "2026-12-02",
-    "added_at": "2026-12-04"
+    "date": "2026-12-05",
+    "headline": "Naturschutz wirkt: Seiwal und Arabische Oryx sind weniger stark bedroht",
+    "summary": "Die Weltnaturschutzunion IUCN hat in ihrer neuesten Roten Liste den Seiwal und die Arabische Oryx in Kategorien mit geringerem Aussterberisiko herabgestuft. Der Seiwal gilt nun als „gefährdet“ statt „stark gefährdet“: Die Zahl geschlechtsreifer Tiere ist von rund 15.000 Mitte der 1970er-Jahre auf heute etwa 45.000 gestiegen, auch dank internationaler Beschränkungen des Walfangs. Die Arabische Oryx, die in den 1970er-Jahren in freier Wildbahn ausgerottet war, wird nun als „potenziell gefährdet“ eingestuft und zählt damit nicht mehr zu den bedrohten Arten. Dank Zuchtprogrammen leben heute wieder mehr als 1.200 erwachsene Tiere in Saudi-Arabien, Oman, den Vereinigten Arabischen Emiraten und Israel. Ganz entwarnen will die IUCN aber nicht: Schiffskollisionen, Fischernetze, Bebauung und Dürren bleiben Gefahren.",
+    "why_positive": "Die beiden Erholungen zeigen, dass konsequenter Artenschutz – vom Walfangverbot bis zur Wiederansiedlung – tatsächlich Arten vor dem Aussterben bewahren kann.",
+    "category": "Tiere & Natur",
+    "category_key": "tiere",
+    "source_name": "de.euronews.com",
+    "source_url": "https://de.euronews.com/2026/12/04/iucn-stuft-seiwal-und-arabische-oryx-herab-naturschutz-zeigt-erfolg",
+    "published_at": "2026-12-04",
+    "added_at": "2026-12-05"
   },
   "archive": [
+    {
+      "date": "2026-12-04",
+      "headline": "Barbarafeiern der Steirischen Eisenstraße sind jetzt UNESCO-Kulturerbe",
+      "summary": "Die Barbarafeiern und Bräuche der Bergleute an der Steirischen Eisenstraße sind in die UNESCO-Liste des immateriellen Kulturerbes der Menschheit aufgenommen worden. Die Entscheidung fiel bei der Sitzung des zwischenstaatlichen UNESCO-Komitees im chinesischen Xiamen. Die Feiern zu Ehren der heiligen Barbara, der Schutzpatronin der Bergleute, stehen für eine jahrhundertealte Kultur der Solidarität und gegenseitigen Verantwortung, die aus der gefährlichen Arbeit unter Tage gewachsen ist. Gepflegt wird sie heute von Knappschaften, Berg- und Hüttenleuten, ihren Familien und der Bevölkerung der Bergbauregionen. Es ist das elfte Element Österreichs auf der Liste – und die Auszeichnung fällt mit dem 40-jährigen Bestehen des Vereins Steirische Eisenstraße zusammen.",
+      "why_positive": "Die Anerkennung würdigt eine lebendige Tradition des Zusammenhalts und hilft, sie für kommende Generationen zu bewahren – passend zum heutigen Barbaratag.",
+      "category": "Kultur",
+      "category_key": "kultur",
+      "source_name": "steiermark.orf.at",
+      "source_url": "https://steiermark.orf.at/stories/3381969/",
+      "published_at": "2026-12-02",
+      "added_at": "2026-12-04"
+    },
     {
       "date": "2026-12-03",
       "headline": "Kölner HIV-Forschung: Antikörper halten Virus bei Patient seit neun Jahren in Schach",
