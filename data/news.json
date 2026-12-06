@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-05"
+    "updated_at": "2026-12-06"
   },
   "current": {
-    "date": "2026-12-05",
-    "headline": "Naturschutz wirkt: Seiwal und Arabische Oryx sind weniger stark bedroht",
-    "summary": "Die Weltnaturschutzunion IUCN hat in ihrer neuesten Roten Liste den Seiwal und die Arabische Oryx in Kategorien mit geringerem Aussterberisiko herabgestuft. Der Seiwal gilt nun als „gefährdet“ statt „stark gefährdet“: Die Zahl geschlechtsreifer Tiere ist von rund 15.000 Mitte der 1970er-Jahre auf heute etwa 45.000 gestiegen, auch dank internationaler Beschränkungen des Walfangs. Die Arabische Oryx, die in den 1970er-Jahren in freier Wildbahn ausgerottet war, wird nun als „potenziell gefährdet“ eingestuft und zählt damit nicht mehr zu den bedrohten Arten. Dank Zuchtprogrammen leben heute wieder mehr als 1.200 erwachsene Tiere in Saudi-Arabien, Oman, den Vereinigten Arabischen Emiraten und Israel. Ganz entwarnen will die IUCN aber nicht: Schiffskollisionen, Fischernetze, Bebauung und Dürren bleiben Gefahren.",
-    "why_positive": "Die beiden Erholungen zeigen, dass konsequenter Artenschutz – vom Walfangverbot bis zur Wiederansiedlung – tatsächlich Arten vor dem Aussterben bewahren kann.",
-    "category": "Tiere & Natur",
-    "category_key": "tiere",
-    "source_name": "de.euronews.com",
-    "source_url": "https://de.euronews.com/2026/12/04/iucn-stuft-seiwal-und-arabische-oryx-herab-naturschutz-zeigt-erfolg",
-    "published_at": "2026-12-04",
-    "added_at": "2026-12-05"
+    "date": "2026-12-06",
+    "headline": "Mehr als 900 neue Arten in Ostafrika wissenschaftlich beschrieben",
+    "summary": "Forschende haben in Ostafrika zwischen 2015 und 2025 insgesamt 940 Tier- und Pflanzenarten erstmals wissenschaftlich beschrieben, wie ein Bericht der Naturschutzorganisation WWF zeigt. Die Funde stammen aus Burundi, Äthiopien, Kenia, Ruanda, Tansania und Uganda – allein auf Tansania entfallen 506 Arten. Darunter sind 607 wirbellose Tiere, 168 Pflanzen und Pilze, 61 Fische, 51 Reptilien, 32 Amphibien, 16 Säugetiere und fünf Vogelarten. Zu den Neuentdeckungen zählen etwa eine Kröte vom Mount Kenya, die so eigenständig ist, dass sie eine eigene Gattung bildet, und ein violett-rosa Rifffisch vor Sansibar. Viele der Lebensräume sind allerdings durch Abholzung, Landwirtschaft, Verschmutzung und die Klimakrise gefährdet, weshalb der WWF mehr grenzüberschreitenden Schutz fordert.",
+    "why_positive": "Die Entdeckungen zeigen, wie reich und noch wenig erforscht die Natur Ostafrikas ist – und wer Arten kennt, kann sie gezielt schützen, bevor ihre Vielfalt verloren geht.",
+    "category": "Wissenschaft",
+    "category_key": "wissenschaft",
+    "source_name": "science.orf.at",
+    "source_url": "https://science.orf.at/stories/3238466/",
+    "published_at": "2026-12-03",
+    "added_at": "2026-12-06"
   },
   "archive": [
+    {
+      "date": "2026-12-05",
+      "headline": "Naturschutz wirkt: Seiwal und Arabische Oryx sind weniger stark bedroht",
+      "summary": "Die Weltnaturschutzunion IUCN hat in ihrer neuesten Roten Liste den Seiwal und die Arabische Oryx in Kategorien mit geringerem Aussterberisiko herabgestuft. Der Seiwal gilt nun als „gefährdet“ statt „stark gefährdet“: Die Zahl geschlechtsreifer Tiere ist von rund 15.000 Mitte der 1970er-Jahre auf heute etwa 45.000 gestiegen, auch dank internationaler Beschränkungen des Walfangs. Die Arabische Oryx, die in den 1970er-Jahren in freier Wildbahn ausgerottet war, wird nun als „potenziell gefährdet“ eingestuft und zählt damit nicht mehr zu den bedrohten Arten. Dank Zuchtprogrammen leben heute wieder mehr als 1.200 erwachsene Tiere in Saudi-Arabien, Oman, den Vereinigten Arabischen Emiraten und Israel. Ganz entwarnen will die IUCN aber nicht: Schiffskollisionen, Fischernetze, Bebauung und Dürren bleiben Gefahren.",
+      "why_positive": "Die beiden Erholungen zeigen, dass konsequenter Artenschutz – vom Walfangverbot bis zur Wiederansiedlung – tatsächlich Arten vor dem Aussterben bewahren kann.",
+      "category": "Tiere & Natur",
+      "category_key": "tiere",
+      "source_name": "de.euronews.com",
+      "source_url": "https://de.euronews.com/2026/12/04/iucn-stuft-seiwal-und-arabische-oryx-herab-naturschutz-zeigt-erfolg",
+      "published_at": "2026-12-04",
+      "added_at": "2026-12-05"
+    },
     {
       "date": "2026-12-04",
       "headline": "Barbarafeiern der Steirischen Eisenstraße sind jetzt UNESCO-Kulturerbe",
