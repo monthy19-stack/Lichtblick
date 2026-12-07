@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-06"
+    "updated_at": "2026-12-07"
   },
   "current": {
-    "date": "2026-12-06",
-    "headline": "Mehr als 900 neue Arten in Ostafrika wissenschaftlich beschrieben",
-    "summary": "Forschende haben in Ostafrika zwischen 2015 und 2025 insgesamt 940 Tier- und Pflanzenarten erstmals wissenschaftlich beschrieben, wie ein Bericht der Naturschutzorganisation WWF zeigt. Die Funde stammen aus Burundi, Äthiopien, Kenia, Ruanda, Tansania und Uganda – allein auf Tansania entfallen 506 Arten. Darunter sind 607 wirbellose Tiere, 168 Pflanzen und Pilze, 61 Fische, 51 Reptilien, 32 Amphibien, 16 Säugetiere und fünf Vogelarten. Zu den Neuentdeckungen zählen etwa eine Kröte vom Mount Kenya, die so eigenständig ist, dass sie eine eigene Gattung bildet, und ein violett-rosa Rifffisch vor Sansibar. Viele der Lebensräume sind allerdings durch Abholzung, Landwirtschaft, Verschmutzung und die Klimakrise gefährdet, weshalb der WWF mehr grenzüberschreitenden Schutz fordert.",
-    "why_positive": "Die Entdeckungen zeigen, wie reich und noch wenig erforscht die Natur Ostafrikas ist – und wer Arten kennt, kann sie gezielt schützen, bevor ihre Vielfalt verloren geht.",
-    "category": "Wissenschaft",
-    "category_key": "wissenschaft",
-    "source_name": "science.orf.at",
-    "source_url": "https://science.orf.at/stories/3238466/",
-    "published_at": "2026-12-03",
-    "added_at": "2026-12-06"
+    "date": "2026-12-07",
+    "headline": "Windstrom für den Süden: Erste Nord-Süd-Stromautobahn „Ultranet“ ist in Betrieb",
+    "summary": "Die Gleichstromleitung Ultranet ist in Meerbusch symbolisch in Betrieb genommen worden. Auf 340 Kilometern verbindet sie Meerbusch-Osterath in Nordrhein-Westfalen mit Philippsburg in Baden-Württemberg und soll vor allem Windstrom aus dem Norden in den Südwesten bringen. Betrieben wird sie von Amprion und TransnetBW; anders als andere große Gleichstromprojekte läuft sie nicht als Erdkabel, sondern als sogenannte Hybridleitung auf bestehenden Masten. Ultranet ist das erste von vier großen Gleichstromprojekten in Deutschland, das fertig geworden ist.",
+    "why_positive": "Die Leitung bringt sauberen Windstrom dorthin, wo er gebraucht wird – laut Bundesnetzagentur ein wichtiger Meilenstein der Energiewende, der zudem teure Eingriffe ins Stromnetz spürbar verringern soll.",
+    "category": "Umwelt & Klima",
+    "category_key": "umwelt",
+    "source_name": "stuttgarter-zeitung.de",
+    "source_url": "https://www.stuttgarter-zeitung.de/wirtschaft/meilenstein-der-energiewende-erste-nord-sued-stromautobahn-ultranet-geht-in-betrieb-79816694.html",
+    "published_at": "2026-12-04",
+    "added_at": "2026-12-07"
   },
   "archive": [
+    {
+      "date": "2026-12-06",
+      "headline": "Mehr als 900 neue Arten in Ostafrika wissenschaftlich beschrieben",
+      "summary": "Forschende haben in Ostafrika zwischen 2015 und 2025 insgesamt 940 Tier- und Pflanzenarten erstmals wissenschaftlich beschrieben, wie ein Bericht der Naturschutzorganisation WWF zeigt. Die Funde stammen aus Burundi, Äthiopien, Kenia, Ruanda, Tansania und Uganda – allein auf Tansania entfallen 506 Arten. Darunter sind 607 wirbellose Tiere, 168 Pflanzen und Pilze, 61 Fische, 51 Reptilien, 32 Amphibien, 16 Säugetiere und fünf Vogelarten. Zu den Neuentdeckungen zählen etwa eine Kröte vom Mount Kenya, die so eigenständig ist, dass sie eine eigene Gattung bildet, und ein violett-rosa Rifffisch vor Sansibar. Viele der Lebensräume sind allerdings durch Abholzung, Landwirtschaft, Verschmutzung und die Klimakrise gefährdet, weshalb der WWF mehr grenzüberschreitenden Schutz fordert.",
+      "why_positive": "Die Entdeckungen zeigen, wie reich und noch wenig erforscht die Natur Ostafrikas ist – und wer Arten kennt, kann sie gezielt schützen, bevor ihre Vielfalt verloren geht.",
+      "category": "Wissenschaft",
+      "category_key": "wissenschaft",
+      "source_name": "science.orf.at",
+      "source_url": "https://science.orf.at/stories/3238466/",
+      "published_at": "2026-12-03",
+      "added_at": "2026-12-06"
+    },
     {
       "date": "2026-12-05",
       "headline": "Naturschutz wirkt: Seiwal und Arabische Oryx sind weniger stark bedroht",
