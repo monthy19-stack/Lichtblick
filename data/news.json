@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-08"
   },
   "current": {
-    "date": "2026-12-07",
-    "headline": "Windstrom für den Süden: Erste Nord-Süd-Stromautobahn „Ultranet“ ist in Betrieb",
-    "summary": "Die Gleichstromleitung Ultranet ist in Meerbusch symbolisch in Betrieb genommen worden. Auf 340 Kilometern verbindet sie Meerbusch-Osterath in Nordrhein-Westfalen mit Philippsburg in Baden-Württemberg und soll vor allem Windstrom aus dem Norden in den Südwesten bringen. Betrieben wird sie von Amprion und TransnetBW; anders als andere große Gleichstromprojekte läuft sie nicht als Erdkabel, sondern als sogenannte Hybridleitung auf bestehenden Masten. Ultranet ist das erste von vier großen Gleichstromprojekten in Deutschland, das fertig geworden ist.",
-    "why_positive": "Die Leitung bringt sauberen Windstrom dorthin, wo er gebraucht wird – laut Bundesnetzagentur ein wichtiger Meilenstein der Energiewende, der zudem teure Eingriffe ins Stromnetz spürbar verringern soll.",
-    "category": "Umwelt & Klima",
-    "category_key": "umwelt",
-    "source_name": "stuttgarter-zeitung.de",
-    "source_url": "https://www.stuttgarter-zeitung.de/wirtschaft/meilenstein-der-energiewende-erste-nord-sued-stromautobahn-ultranet-geht-in-betrieb-79816694.html",
-    "published_at": "2026-12-04",
-    "added_at": "2026-12-07"
+    "date": "2026-12-08",
+    "headline": "56. Weltcupsieg: Marco Odermatt ist alleiniger Schweizer Rekordsieger",
+    "summary": "Marco Odermatt hat den Weltcup-Riesenslalom im amerikanischen Beaver Creek gewonnen. Nach Führung im ersten Lauf setzte er sich mit 0,64 Sekunden Vorsprung vor Lucas Pinheiro Braathen durch, sein Landsmann Loïc Meillard wurde Dritter. Es war Odermatts erster Riesenslalom-Sieg seit Adelboden vor fast elf Monaten – und sein 56. Weltcupsieg insgesamt. Damit hat er Vreni Schneider überholt und ist nun alleiniger Schweizer Weltcup-Rekordsieger.",
+    "why_positive": "Ein historischer Sportmoment: Odermatt krönt seine Ausnahmekarriere mit einem Rekord, und mit Meillards Podestplatz nach überstandenem Virusinfekt gab es gleich doppelten Grund zur Freude.",
+    "category": "Sport",
+    "category_key": "sport",
+    "source_name": "srf.ch",
+    "source_url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-beaver-creek-odermatt-schlaegt-im-riesen-zurueck-und-holt-den-56-weltcupsieg",
+    "published_at": "2026-12-06",
+    "added_at": "2026-12-08"
   },
   "archive": [
+    {
+      "date": "2026-12-07",
+      "headline": "Windstrom für den Süden: Erste Nord-Süd-Stromautobahn „Ultranet“ ist in Betrieb",
+      "summary": "Die Gleichstromleitung Ultranet ist in Meerbusch symbolisch in Betrieb genommen worden. Auf 340 Kilometern verbindet sie Meerbusch-Osterath in Nordrhein-Westfalen mit Philippsburg in Baden-Württemberg und soll vor allem Windstrom aus dem Norden in den Südwesten bringen. Betrieben wird sie von Amprion und TransnetBW; anders als andere große Gleichstromprojekte läuft sie nicht als Erdkabel, sondern als sogenannte Hybridleitung auf bestehenden Masten. Ultranet ist das erste von vier großen Gleichstromprojekten in Deutschland, das fertig geworden ist.",
+      "why_positive": "Die Leitung bringt sauberen Windstrom dorthin, wo er gebraucht wird – laut Bundesnetzagentur ein wichtiger Meilenstein der Energiewende, der zudem teure Eingriffe ins Stromnetz spürbar verringern soll.",
+      "category": "Umwelt & Klima",
+      "category_key": "umwelt",
+      "source_name": "stuttgarter-zeitung.de",
+      "source_url": "https://www.stuttgarter-zeitung.de/wirtschaft/meilenstein-der-energiewende-erste-nord-sued-stromautobahn-ultranet-geht-in-betrieb-79816694.html",
+      "published_at": "2026-12-04",
+      "added_at": "2026-12-07"
+    },
     {
       "date": "2026-12-06",
       "headline": "Mehr als 900 neue Arten in Ostafrika wissenschaftlich beschrieben",
