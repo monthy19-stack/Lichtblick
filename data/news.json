@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-10"
+    "updated_at": "2026-12-11"
   },
   "current": {
-    "date": "2026-12-10",
-    "headline": "„Geradezu magisch“: Neues NASA-Teleskop Roman liefert erste Bilder des Alls",
-    "summary": "Rund drei Monate nach seinem Start hat das Nancy-Grace-Roman-Weltraumteleskop der NASA seine ersten sieben Aufnahmen geliefert. Sie zeigen unter anderem den Carinanebel mit seinen „kosmischen Klippen“, den Orionnebel, die Große Magellansche Wolke und die Galaxien Fornax A und NGC 1317. Das Teleskop arbeitet ähnlich wie Hubble, erfasst aber viel größere Himmelsbereiche in kürzerer Zeit: Wofür Hubble ein Jahrhundert bräuchte, schafft Roman laut NASA-Fachleuten in einem Monat. Mit einem „neuen Atlas des Universums“ soll es nach Exoplaneten suchen und helfen, Rätsel wie die Dunkle Energie zu lösen.",
-    "why_positive": "Die ersten Bilder zeigen, dass ein jahrelang vorbereitetes Großprojekt funktioniert und der Forschung ein mächtiges neues Werkzeug gibt. Benannt ist das Teleskop nach Nancy Grace Roman, einer der ersten Frauen in einer Führungsposition bei der NASA.",
-    "category": "Wissenschaft",
-    "category_key": "wissenschaft",
+    "date": "2026-12-11",
+    "headline": "Mit 21 Jahren: Der Usbeke Jawochir Sindarow ist neuer Schach-Weltmeister",
+    "summary": "Jawochir Sindarow aus Usbekistan hat zum ersten Mal die Schach-Weltmeisterschaft gewonnen. Im Duell gegen den Titelverteidiger Gukesh Dommaraju aus Indien reichte ihm in der 13. Partie ein Remis nach 69 Zügen und mehr als fünf Stunden Spielzeit. Insgesamt gewann Sindarow drei Partien, Gukesh eine, alle übrigen endeten unentschieden. Ausgetragen wurde der Titelkampf seit Ende November in der Bibliotheca Bodmeriana, einem Literaturmuseum am Genfersee. Erst am Dienstag hatte Sindarow seinen 21. Geburtstag mit einem wichtigen Sieg gefeiert.",
+    "why_positive": "Ein junger Spieler krönt mit großer Ruhe und Ausdauer seinen Weg an die Weltspitze. Das Duell zweier Anfang Zwanzigjähriger zeigt, wie lebendig und international der Schachsport heute ist.",
+    "category": "Sport",
+    "category_key": "sport",
     "source_name": "zdfheute.de",
-    "source_url": "https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html",
-    "published_at": "2026-12-08",
-    "added_at": "2026-12-10"
+    "source_url": "https://www.zdfheute.de/sport/schach-jawochir-sindarow-weltmeister-100.html",
+    "published_at": "2026-12-10",
+    "added_at": "2026-12-11"
   },
   "archive": [
+    {
+      "date": "2026-12-10",
+      "headline": "„Geradezu magisch“: Neues NASA-Teleskop Roman liefert erste Bilder des Alls",
+      "summary": "Rund drei Monate nach seinem Start hat das Nancy-Grace-Roman-Weltraumteleskop der NASA seine ersten sieben Aufnahmen geliefert. Sie zeigen unter anderem den Carinanebel mit seinen „kosmischen Klippen“, den Orionnebel, die Große Magellansche Wolke und die Galaxien Fornax A und NGC 1317. Das Teleskop arbeitet ähnlich wie Hubble, erfasst aber viel größere Himmelsbereiche in kürzerer Zeit: Wofür Hubble ein Jahrhundert bräuchte, schafft Roman laut NASA-Fachleuten in einem Monat. Mit einem „neuen Atlas des Universums“ soll es nach Exoplaneten suchen und helfen, Rätsel wie die Dunkle Energie zu lösen.",
+      "why_positive": "Die ersten Bilder zeigen, dass ein jahrelang vorbereitetes Großprojekt funktioniert und der Forschung ein mächtiges neues Werkzeug gibt. Benannt ist das Teleskop nach Nancy Grace Roman, einer der ersten Frauen in einer Führungsposition bei der NASA.",
+      "category": "Wissenschaft",
+      "category_key": "wissenschaft",
+      "source_name": "zdfheute.de",
+      "source_url": "https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html",
+      "published_at": "2026-12-08",
+      "added_at": "2026-12-10"
+    },
     {
       "date": "2026-12-09",
       "headline": "280.000 gepflanzte Bäume: Seltener Hihi-Vogel blüht in Neuseeland wieder auf",
