@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-11"
+    "updated_at": "2026-12-12"
   },
   "current": {
-    "date": "2026-12-11",
-    "headline": "Mit 21 Jahren: Der Usbeke Jawochir Sindarow ist neuer Schach-Weltmeister",
-    "summary": "Jawochir Sindarow aus Usbekistan hat zum ersten Mal die Schach-Weltmeisterschaft gewonnen. Im Duell gegen den Titelverteidiger Gukesh Dommaraju aus Indien reichte ihm in der 13. Partie ein Remis nach 69 Zügen und mehr als fünf Stunden Spielzeit. Insgesamt gewann Sindarow drei Partien, Gukesh eine, alle übrigen endeten unentschieden. Ausgetragen wurde der Titelkampf seit Ende November in der Bibliotheca Bodmeriana, einem Literaturmuseum am Genfersee. Erst am Dienstag hatte Sindarow seinen 21. Geburtstag mit einem wichtigen Sieg gefeiert.",
-    "why_positive": "Ein junger Spieler krönt mit großer Ruhe und Ausdauer seinen Weg an die Weltspitze. Das Duell zweier Anfang Zwanzigjähriger zeigt, wie lebendig und international der Schachsport heute ist.",
-    "category": "Sport",
-    "category_key": "sport",
-    "source_name": "zdfheute.de",
-    "source_url": "https://www.zdfheute.de/sport/schach-jawochir-sindarow-weltmeister-100.html",
-    "published_at": "2026-12-10",
-    "added_at": "2026-12-11"
+    "date": "2026-12-12",
+    "headline": "Nach fast vier Wochen Funkstille: Voyager 1 sendet wieder Daten zur Erde",
+    "summary": "Die fast 50 Jahre alte NASA-Raumsonde Voyager 1 übermittelt seit dem 8. Dezember wieder Daten zur Erde. Ab dem 14. November war von ihr nur noch die leere Trägerwelle des Bordsenders zu empfangen gewesen. Ursache war ein Fehler im Flight Data Subsystem, dem Bordcomputer, der die Daten für die Übertragung aufbereitet. Mithilfe von Unterlagen aus früheren Pannen in den Jahren 1981 und 2023 startete das Team den Computer aus der Ferne neu und korrigierte die durcheinandergeratenen Werte. Das gelang über eine Entfernung von rund 25,9 Milliarden Kilometern, bei der ein Funksignal hin und zurück 48 Stunden braucht.",
+    "why_positive": "Mit Geduld, Erfahrung und alten Aufzeichnungen ist es gelungen, eine der ältesten Raumsonden der Menschheit zurückzuholen. So kann Voyager 1 aus den Tiefen des Alls weiter Informationen zur Erde schicken.",
+    "category": "Technologie",
+    "category_key": "technologie",
+    "source_name": "spektrum.de",
+    "source_url": "https://www.spektrum.de/news/voyager-1-sendet-wieder-daten-zur-erde/2358573",
+    "published_at": "2026-12-11",
+    "added_at": "2026-12-12"
   },
   "archive": [
+    {
+      "date": "2026-12-11",
+      "headline": "Mit 21 Jahren: Der Usbeke Jawochir Sindarow ist neuer Schach-Weltmeister",
+      "summary": "Jawochir Sindarow aus Usbekistan hat zum ersten Mal die Schach-Weltmeisterschaft gewonnen. Im Duell gegen den Titelverteidiger Gukesh Dommaraju aus Indien reichte ihm in der 13. Partie ein Remis nach 69 Zügen und mehr als fünf Stunden Spielzeit. Insgesamt gewann Sindarow drei Partien, Gukesh eine, alle übrigen endeten unentschieden. Ausgetragen wurde der Titelkampf seit Ende November in der Bibliotheca Bodmeriana, einem Literaturmuseum am Genfersee. Erst am Dienstag hatte Sindarow seinen 21. Geburtstag mit einem wichtigen Sieg gefeiert.",
+      "why_positive": "Ein junger Spieler krönt mit großer Ruhe und Ausdauer seinen Weg an die Weltspitze. Das Duell zweier Anfang Zwanzigjähriger zeigt, wie lebendig und international der Schachsport heute ist.",
+      "category": "Sport",
+      "category_key": "sport",
+      "source_name": "zdfheute.de",
+      "source_url": "https://www.zdfheute.de/sport/schach-jawochir-sindarow-weltmeister-100.html",
+      "published_at": "2026-12-10",
+      "added_at": "2026-12-11"
+    },
     {
       "date": "2026-12-10",
       "headline": "„Geradezu magisch“: Neues NASA-Teleskop Roman liefert erste Bilder des Alls",
