@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-12"
+    "updated_at": "2026-12-13"
   },
   "current": {
-    "date": "2026-12-12",
-    "headline": "Nach fast vier Wochen Funkstille: Voyager 1 sendet wieder Daten zur Erde",
-    "summary": "Die fast 50 Jahre alte NASA-Raumsonde Voyager 1 übermittelt seit dem 8. Dezember wieder Daten zur Erde. Ab dem 14. November war von ihr nur noch die leere Trägerwelle des Bordsenders zu empfangen gewesen. Ursache war ein Fehler im Flight Data Subsystem, dem Bordcomputer, der die Daten für die Übertragung aufbereitet. Mithilfe von Unterlagen aus früheren Pannen in den Jahren 1981 und 2023 startete das Team den Computer aus der Ferne neu und korrigierte die durcheinandergeratenen Werte. Das gelang über eine Entfernung von rund 25,9 Milliarden Kilometern, bei der ein Funksignal hin und zurück 48 Stunden braucht.",
-    "why_positive": "Mit Geduld, Erfahrung und alten Aufzeichnungen ist es gelungen, eine der ältesten Raumsonden der Menschheit zurückzuholen. So kann Voyager 1 aus den Tiefen des Alls weiter Informationen zur Erde schicken.",
-    "category": "Technologie",
-    "category_key": "technologie",
-    "source_name": "spektrum.de",
-    "source_url": "https://www.spektrum.de/news/voyager-1-sendet-wieder-daten-zur-erde/2358573",
-    "published_at": "2026-12-11",
-    "added_at": "2026-12-12"
+    "date": "2026-12-13",
+    "headline": "Neue Wildtierbrücke über die A9: Hirsche und Rehe queren bald gefahrlos die Autobahn",
+    "summary": "Im Kanton Waadt ist nach zwei Jahren Bauzeit eine neue Wildtierbrücke über die Autobahn A9 fertiggestellt worden. Sie liegt zwischen Villeneuve und Aigle auf der Höhe von Roche und verbindet zwei bewaldete Korridore zwischen den Voralpen und der Rhoneebene. Der 45 Meter breite Bogen überspannt eine Strecke mit rund 60.000 Fahrzeugen täglich; weil der Bau in einem geschützten Moorgebiet lag, mussten Pfähle 30 Meter tief gesetzt werden. Wildschweine, Hirsche und Rehe sollen so wieder zueinanderfinden, Hecken sowie Stein- und Holzhaufen bieten Kleintieren Unterschlupf. Derzeit laufen letzte Arbeiten wie die Bepflanzung, die Einweihung ist für Anfang 2027 geplant.",
+    "why_positive": "Die Brücke verbindet Lebensräume, die die Autobahn bisher getrennt hat, und schützt Tiere wie Menschen vor gefährlichen Wildunfällen.",
+    "category": "Tiere & Natur",
+    "category_key": "tiere",
+    "source_name": "srf.ch",
+    "source_url": "https://www.srf.ch/news/dialog/nach-zwei-jahren-bauzeit-wildtierbruecke-ueber-der-autobahn-a9-ist-fertiggestellt",
+    "published_at": "2026-12-12",
+    "added_at": "2026-12-13"
   },
   "archive": [
+    {
+      "date": "2026-12-12",
+      "headline": "Nach fast vier Wochen Funkstille: Voyager 1 sendet wieder Daten zur Erde",
+      "summary": "Die fast 50 Jahre alte NASA-Raumsonde Voyager 1 übermittelt seit dem 8. Dezember wieder Daten zur Erde. Ab dem 14. November war von ihr nur noch die leere Trägerwelle des Bordsenders zu empfangen gewesen. Ursache war ein Fehler im Flight Data Subsystem, dem Bordcomputer, der die Daten für die Übertragung aufbereitet. Mithilfe von Unterlagen aus früheren Pannen in den Jahren 1981 und 2023 startete das Team den Computer aus der Ferne neu und korrigierte die durcheinandergeratenen Werte. Das gelang über eine Entfernung von rund 25,9 Milliarden Kilometern, bei der ein Funksignal hin und zurück 48 Stunden braucht.",
+      "why_positive": "Mit Geduld, Erfahrung und alten Aufzeichnungen ist es gelungen, eine der ältesten Raumsonden der Menschheit zurückzuholen. So kann Voyager 1 aus den Tiefen des Alls weiter Informationen zur Erde schicken.",
+      "category": "Technologie",
+      "category_key": "technologie",
+      "source_name": "spektrum.de",
+      "source_url": "https://www.spektrum.de/news/voyager-1-sendet-wieder-daten-zur-erde/2358573",
+      "published_at": "2026-12-11",
+      "added_at": "2026-12-12"
+    },
     {
       "date": "2026-12-11",
       "headline": "Mit 21 Jahren: Der Usbeke Jawochir Sindarow ist neuer Schach-Weltmeister",
