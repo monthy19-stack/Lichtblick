@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-13"
+    "updated_at": "2026-12-14"
   },
   "current": {
-    "date": "2026-12-13",
-    "headline": "Neue Wildtierbrücke über die A9: Hirsche und Rehe queren bald gefahrlos die Autobahn",
-    "summary": "Im Kanton Waadt ist nach zwei Jahren Bauzeit eine neue Wildtierbrücke über die Autobahn A9 fertiggestellt worden. Sie liegt zwischen Villeneuve und Aigle auf der Höhe von Roche und verbindet zwei bewaldete Korridore zwischen den Voralpen und der Rhoneebene. Der 45 Meter breite Bogen überspannt eine Strecke mit rund 60.000 Fahrzeugen täglich; weil der Bau in einem geschützten Moorgebiet lag, mussten Pfähle 30 Meter tief gesetzt werden. Wildschweine, Hirsche und Rehe sollen so wieder zueinanderfinden, Hecken sowie Stein- und Holzhaufen bieten Kleintieren Unterschlupf. Derzeit laufen letzte Arbeiten wie die Bepflanzung, die Einweihung ist für Anfang 2027 geplant.",
-    "why_positive": "Die Brücke verbindet Lebensräume, die die Autobahn bisher getrennt hat, und schützt Tiere wie Menschen vor gefährlichen Wildunfällen.",
-    "category": "Tiere & Natur",
-    "category_key": "tiere",
-    "source_name": "srf.ch",
-    "source_url": "https://www.srf.ch/news/dialog/nach-zwei-jahren-bauzeit-wildtierbruecke-ueber-der-autobahn-a9-ist-fertiggestellt",
-    "published_at": "2026-12-12",
-    "added_at": "2026-12-13"
+    "date": "2026-12-14",
+    "headline": "Rekord bei „Ein Herz für Kinder“: Über 30 Millionen Euro für Kinder in Not",
+    "summary": "Bei der Spendengala „Ein Herz für Kinder“ am Samstagabend in Berlin sind 30.042.683 Euro zusammengekommen – so viel wie nie zuvor. Im Vorjahr waren es mehr als 26 Millionen Euro. Das Geld fließt in nationale und internationale Hilfsprojekte für Kinder in Not. In der von Johannes B. Kerner moderierten Sendung wurden unter anderem Kinder auf einer Elektroschrott-Halde in Ghana und das Projekt „Wasserhelden“ in Ansbach vorgestellt, in dem Kinder mit Behinderung schwimmen lernen. Arche-Gründer Bernd Siggelkow erhielt den Ehrenpreis „Das Goldene Herz“.",
+    "why_positive": "Die Rekordsumme zeigt, wie groß die Hilfsbereitschaft der Menschen ist – und sie kommt ganz konkret Kindern zugute, die Unterstützung dringend brauchen.",
+    "category": "Gesellschaft",
+    "category_key": "gesellschaft",
+    "source_name": "zdfheute.de",
+    "source_url": "https://www.zdfheute.de/panorama/spendengala-kinder-hilfe-promis-rekord-100.html",
+    "published_at": "2026-12-13",
+    "added_at": "2026-12-14"
   },
   "archive": [
+    {
+      "date": "2026-12-13",
+      "headline": "Neue Wildtierbrücke über die A9: Hirsche und Rehe queren bald gefahrlos die Autobahn",
+      "summary": "Im Kanton Waadt ist nach zwei Jahren Bauzeit eine neue Wildtierbrücke über die Autobahn A9 fertiggestellt worden. Sie liegt zwischen Villeneuve und Aigle auf der Höhe von Roche und verbindet zwei bewaldete Korridore zwischen den Voralpen und der Rhoneebene. Der 45 Meter breite Bogen überspannt eine Strecke mit rund 60.000 Fahrzeugen täglich; weil der Bau in einem geschützten Moorgebiet lag, mussten Pfähle 30 Meter tief gesetzt werden. Wildschweine, Hirsche und Rehe sollen so wieder zueinanderfinden, Hecken sowie Stein- und Holzhaufen bieten Kleintieren Unterschlupf. Derzeit laufen letzte Arbeiten wie die Bepflanzung, die Einweihung ist für Anfang 2027 geplant.",
+      "why_positive": "Die Brücke verbindet Lebensräume, die die Autobahn bisher getrennt hat, und schützt Tiere wie Menschen vor gefährlichen Wildunfällen.",
+      "category": "Tiere & Natur",
+      "category_key": "tiere",
+      "source_name": "srf.ch",
+      "source_url": "https://www.srf.ch/news/dialog/nach-zwei-jahren-bauzeit-wildtierbruecke-ueber-der-autobahn-a9-ist-fertiggestellt",
+      "published_at": "2026-12-12",
+      "added_at": "2026-12-13"
+    },
     {
       "date": "2026-12-12",
       "headline": "Nach fast vier Wochen Funkstille: Voyager 1 sendet wieder Daten zur Erde",
