@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-15"
+    "updated_at": "2026-12-16"
   },
   "current": {
-    "date": "2026-12-15",
-    "headline": "Christbaum aus nur einem Molekül: Forschende bauen winzige Lichtershow",
-    "summary": "Ein internationales Forschungsteam hat den vermutlich kleinsten Christbaum der Welt gebaut: ein einzelnes Molekül, nur rund einen Milliardstel Meter groß. Das „Christmascene“ getaufte Molekül besteht aus 39 Kohlenstoff- und 17 Wasserstoffatomen – etwa 50.000 davon nebeneinander wären so dick wie ein menschliches Haar. Beteiligt waren unter anderem das INL in Portugal, die Schweizer Empa, die TU Dresden und das Max-Planck-Institut für Mikrostrukturphysik in Halle. Unter dem Rastertunnelmikroskop zeigt das Molekül je nach angelegter Spannung unterschiedliche Quantenzustände als farbige Muster, ähnlich einer Lichterkette. Das Team forscht eigentlich an Nanographenen, die als Bausteine für künftige Quantentechnologien gelten.",
-    "why_positive": "Die festliche Spielerei zeigt, wie präzise Forschende heute einzelne Atome anordnen können – Grundlagenarbeit, die eines Tages zu leistungsfähigen Computern und genauen Sensoren beitragen könnte.",
-    "category": "Wissenschaft",
-    "category_key": "wissenschaft",
-    "source_name": "science.orf.at",
-    "source_url": "https://science.orf.at/stories/3238630/",
-    "published_at": "2026-12-14",
-    "added_at": "2026-12-15"
+    "date": "2026-12-16",
+    "headline": "Eiskegel und Korallenklänge: Wie Forschende geschädigte Natur wieder heilen",
+    "summary": "Forschende in aller Welt erproben neue Wege, um bedrohte Ökosysteme zu stabilisieren – und setzen dabei auf natürliche Prozesse. In den chilenischen Anden bauen zwei Ingenieure seit sechs Jahren riesige Eiskegel, die Winterwasser speichern und es im Hochsommer an ein vom Klimawandel geschwächtes Bergfeuchtgebiet abgeben sollen; die Idee stammt aus dem Himalaya. Am Great Barrier Reef lockten Unterwasser-Lautsprecher an geschädigten Testriffen nach sechs Wochen doppelt so viele Jungfische an, die Artenvielfalt lag um 50 Prozent höher als an Vergleichsriffen. In Val Thorens in den französischen Alpen wurde ein durch Skianlagen beschädigtes Feuchtgebiet mithilfe alter Luftbilder wiederhergestellt, und auf der Île de Kembs unterhalb von Basel kehrte die Artenvielfalt nach der Renaturierung schnell zurück.",
+    "why_positive": "Die Beispiele zeigen, dass die Zerstörung von Natur nicht immer endgültig ist – mit Einfallsreichtum und Geduld können sich geschädigte Lebensräume wieder erholen.",
+    "category": "Umwelt & Klima",
+    "category_key": "umwelt",
+    "source_name": "srf.ch",
+    "source_url": "https://www.srf.ch/news/dialog/innovative-ansaetze-eiskegel-und-korallenklaenge-wie-man-oekosysteme-heilen-kann",
+    "published_at": "2026-12-13",
+    "added_at": "2026-12-16"
   },
   "archive": [
+    {
+      "date": "2026-12-15",
+      "headline": "Christbaum aus nur einem Molekül: Forschende bauen winzige Lichtershow",
+      "summary": "Ein internationales Forschungsteam hat den vermutlich kleinsten Christbaum der Welt gebaut: ein einzelnes Molekül, nur rund einen Milliardstel Meter groß. Das „Christmascene“ getaufte Molekül besteht aus 39 Kohlenstoff- und 17 Wasserstoffatomen – etwa 50.000 davon nebeneinander wären so dick wie ein menschliches Haar. Beteiligt waren unter anderem das INL in Portugal, die Schweizer Empa, die TU Dresden und das Max-Planck-Institut für Mikrostrukturphysik in Halle. Unter dem Rastertunnelmikroskop zeigt das Molekül je nach angelegter Spannung unterschiedliche Quantenzustände als farbige Muster, ähnlich einer Lichterkette. Das Team forscht eigentlich an Nanographenen, die als Bausteine für künftige Quantentechnologien gelten.",
+      "why_positive": "Die festliche Spielerei zeigt, wie präzise Forschende heute einzelne Atome anordnen können – Grundlagenarbeit, die eines Tages zu leistungsfähigen Computern und genauen Sensoren beitragen könnte.",
+      "category": "Wissenschaft",
+      "category_key": "wissenschaft",
+      "source_name": "science.orf.at",
+      "source_url": "https://science.orf.at/stories/3238630/",
+      "published_at": "2026-12-14",
+      "added_at": "2026-12-15"
+    },
     {
       "date": "2026-12-14",
       "headline": "Rekord bei „Ein Herz für Kinder“: Über 30 Millionen Euro für Kinder in Not",
