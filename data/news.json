@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-17"
+    "updated_at": "2026-12-18"
   },
   "current": {
-    "date": "2026-12-17",
-    "headline": "„Lebendes Medikament“: Innsbrucker Zelltherapie hilft Mann mit schwerer Muskelkrankheit",
-    "summary": "An der Universitätsklinik Innsbruck ist ein 71-jähriger Vorarlberger mit der Autoimmunerkrankung Myasthenia gravis erfolgreich mit einer CAR-T-Zelltherapie behandelt worden. Er litt unter Doppelbildern und so schweren Schluckstörungen, dass er monatelang über eine Magensonde ernährt werden musste; alle anderen Therapien waren ausgeschöpft. Für die Behandlung wurden seine eigenen Abwehrzellen entnommen, im Labor der Klinik genetisch verändert und ihm per Infusion zurückgegeben. Er ist der erste Patient mit dieser Krankheit in Österreich, der mit vollständig im eigenen Haus hergestellten CAR-T-Zellen behandelt wurde. Heute ist er wieder zu Hause, kann essen, schlucken und sich unterhalten – ganz beschwerdefrei ist er allerdings noch nicht.",
-    "why_positive": "Für einen Mann, dem keine andere Therapie mehr half, hat die Behandlung ein Stück Alltag zurückgebracht – und sie zeigt, dass Zelltherapien künftig auch Menschen mit schweren Autoimmunerkrankungen helfen könnten.",
-    "category": "Gesundheit",
-    "category_key": "gesundheit",
-    "source_name": "vorarlberg.orf.at",
-    "source_url": "https://vorarlberg.orf.at/stories/3383785/",
-    "published_at": "2026-12-15",
-    "added_at": "2026-12-17"
+    "date": "2026-12-18",
+    "headline": "Erste Atomkernuhr der Welt aus Wien ist „Physik-Durchbruch des Jahres“",
+    "summary": "Die britische Fachzeitschrift „Physics World“ hat die erste Atomkernuhr der Welt zum „Physik-Durchbruch des Jahres“ gekürt. Vorgestellt hatte sie Anfang Oktober ein Team um Thorsten Schumm von der Technischen Universität Wien. Die Auszeichnung teilen sich die Wiener mit dem Team von Ekkehard Peik an der Physikalisch-Technischen Bundesanstalt in Braunschweig und einer Forschungsgruppe der Tsinghua-Universität in China. Thorium-Kernuhren könnten helfen, offene Grundfragen der Physik zu klären – etwa, woraus Dunkle Materie besteht. Zudem könnten sie Satellitennavigation künftig bis auf den Millimeter genau machen.",
+    "why_positive": "Forschende aus Österreich, Deutschland und China haben eine völlig neue Art der Zeitmessung möglich gemacht. Das könnte eines Tages etwa autonomes Fahren und Leitsysteme für blinde Menschen deutlich sicherer machen.",
+    "category": "Wissenschaft",
+    "category_key": "wissenschaft",
+    "source_name": "science.orf.at",
+    "source_url": "https://science.orf.at/stories/3238691/",
+    "published_at": "2026-12-17",
+    "added_at": "2026-12-18"
   },
   "archive": [
+    {
+      "date": "2026-12-17",
+      "headline": "„Lebendes Medikament“: Innsbrucker Zelltherapie hilft Mann mit schwerer Muskelkrankheit",
+      "summary": "An der Universitätsklinik Innsbruck ist ein 71-jähriger Vorarlberger mit der Autoimmunerkrankung Myasthenia gravis erfolgreich mit einer CAR-T-Zelltherapie behandelt worden. Er litt unter Doppelbildern und so schweren Schluckstörungen, dass er monatelang über eine Magensonde ernährt werden musste; alle anderen Therapien waren ausgeschöpft. Für die Behandlung wurden seine eigenen Abwehrzellen entnommen, im Labor der Klinik genetisch verändert und ihm per Infusion zurückgegeben. Er ist der erste Patient mit dieser Krankheit in Österreich, der mit vollständig im eigenen Haus hergestellten CAR-T-Zellen behandelt wurde. Heute ist er wieder zu Hause, kann essen, schlucken und sich unterhalten – ganz beschwerdefrei ist er allerdings noch nicht.",
+      "why_positive": "Für einen Mann, dem keine andere Therapie mehr half, hat die Behandlung ein Stück Alltag zurückgebracht – und sie zeigt, dass Zelltherapien künftig auch Menschen mit schweren Autoimmunerkrankungen helfen könnten.",
+      "category": "Gesundheit",
+      "category_key": "gesundheit",
+      "source_name": "vorarlberg.orf.at",
+      "source_url": "https://vorarlberg.orf.at/stories/3383785/",
+      "published_at": "2026-12-15",
+      "added_at": "2026-12-17"
+    },
     {
       "date": "2026-12-16",
       "headline": "Eiskegel und Korallenklänge: Wie Forschende geschädigte Natur wieder heilen",
