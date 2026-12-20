@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-19"
+    "updated_at": "2026-12-20"
   },
   "current": {
-    "date": "2026-12-19",
-    "headline": "Fit mit 98 Jahren: Brite schafft 25 Liegestütze am Stück – Weltrekord",
-    "summary": "Der Brite Bill Kober hat im Alter von 98 Jahren und 165 Tagen 25 Liegestütze am Stück geschafft. Guinness World Records erkennt ihn damit als ältesten Mann an, dem diese Leistung gelungen ist – in dieser Kategorie war zuvor noch keine Bestmarke erfasst. Der frühere Ingenieur für Präzisionsgetriebe hält sich seit Jahrzehnten täglich mit Liegestützen fit; angefangen hat er schon als Teenager. Heute macht er 40 am Tag, je 20 morgens und abends. Während der Corona-Lockdowns sammelte er mit seinem Hobby Geld für wohltätige Zwecke, und seine Schwiegertochter ermutigte ihn, sein Können für einen Rekordeintrag zu zeigen.",
-    "why_positive": "Bill Kober zeigt, wie viel regelmäßige Bewegung bis ins hohe Alter bewirken kann. Seine Geschichte macht Mut, nie zu spät mit etwas Gutem für sich selbst anzufangen – und es mit anderen zu teilen.",
-    "category": "Gesellschaft",
-    "category_key": "gesellschaft",
-    "source_name": "srf.ch",
-    "source_url": "https://www.srf.ch/news/international/weltrekord-98-jaehriger-schafft-25-liegestuetze-am-stueck",
-    "published_at": "2026-12-16",
-    "added_at": "2026-12-19"
+    "date": "2026-12-20",
+    "headline": "Skispringerin Agnes Reisch fliegt in Engelberg auf Platz zwei",
+    "summary": "Skispringerin Agnes Reisch hat beim ersten Einzelweltcup der Frauen im schweizerischen Engelberg den zweiten Platz belegt. Mit Sprüngen auf 133,0 und 123,5 Meter – der zweite bei starkem Rückenwind – kam die 27-Jährige aus dem Allgäu auf 269,5 Punkte. Sie egalisierte damit ihr bestes Weltcup-Ergebnis und holte das beste deutsche Saisonergebnis. Es ist bereits ihr zweiter Podestplatz in diesem Winter, nachdem sie Ende November in Hinzenbach Dritte geworden war. Es siegte die Japanerin Nozomi Maruyama vor Reisch und der Slowenin Nika Prevc.",
+    "why_positive": "Neun Tage vor dem Start der Vierschanzentournee in Oberstdorf zeigt Agnes Reisch starke Form und macht als klare deutsche Nummer eins Hoffnung auf weitere Erfolge.",
+    "category": "Sport",
+    "category_key": "sport",
+    "source_name": "zdfheute.de",
+    "source_url": "https://www.zdfheute.de/sport/wintersport/skispringen-weltcup-agnes-reisch-100.html",
+    "published_at": "2026-12-19",
+    "added_at": "2026-12-20"
   },
   "archive": [
+    {
+      "date": "2026-12-19",
+      "headline": "Fit mit 98 Jahren: Brite schafft 25 Liegestütze am Stück – Weltrekord",
+      "summary": "Der Brite Bill Kober hat im Alter von 98 Jahren und 165 Tagen 25 Liegestütze am Stück geschafft. Guinness World Records erkennt ihn damit als ältesten Mann an, dem diese Leistung gelungen ist – in dieser Kategorie war zuvor noch keine Bestmarke erfasst. Der frühere Ingenieur für Präzisionsgetriebe hält sich seit Jahrzehnten täglich mit Liegestützen fit; angefangen hat er schon als Teenager. Heute macht er 40 am Tag, je 20 morgens und abends. Während der Corona-Lockdowns sammelte er mit seinem Hobby Geld für wohltätige Zwecke, und seine Schwiegertochter ermutigte ihn, sein Können für einen Rekordeintrag zu zeigen.",
+      "why_positive": "Bill Kober zeigt, wie viel regelmäßige Bewegung bis ins hohe Alter bewirken kann. Seine Geschichte macht Mut, nie zu spät mit etwas Gutem für sich selbst anzufangen – und es mit anderen zu teilen.",
+      "category": "Gesellschaft",
+      "category_key": "gesellschaft",
+      "source_name": "srf.ch",
+      "source_url": "https://www.srf.ch/news/international/weltrekord-98-jaehriger-schafft-25-liegestuetze-am-stueck",
+      "published_at": "2026-12-16",
+      "added_at": "2026-12-19"
+    },
     {
       "date": "2026-12-18",
       "headline": "Erste Atomkernuhr der Welt aus Wien ist „Physik-Durchbruch des Jahres“",
