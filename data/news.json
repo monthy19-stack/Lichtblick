@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-20"
+    "updated_at": "2026-12-21"
   },
   "current": {
-    "date": "2026-12-20",
-    "headline": "Skispringerin Agnes Reisch fliegt in Engelberg auf Platz zwei",
-    "summary": "Skispringerin Agnes Reisch hat beim ersten Einzelweltcup der Frauen im schweizerischen Engelberg den zweiten Platz belegt. Mit Sprüngen auf 133,0 und 123,5 Meter – der zweite bei starkem Rückenwind – kam die 27-Jährige aus dem Allgäu auf 269,5 Punkte. Sie egalisierte damit ihr bestes Weltcup-Ergebnis und holte das beste deutsche Saisonergebnis. Es ist bereits ihr zweiter Podestplatz in diesem Winter, nachdem sie Ende November in Hinzenbach Dritte geworden war. Es siegte die Japanerin Nozomi Maruyama vor Reisch und der Slowenin Nika Prevc.",
-    "why_positive": "Neun Tage vor dem Start der Vierschanzentournee in Oberstdorf zeigt Agnes Reisch starke Form und macht als klare deutsche Nummer eins Hoffnung auf weitere Erfolge.",
-    "category": "Sport",
-    "category_key": "sport",
-    "source_name": "zdfheute.de",
-    "source_url": "https://www.zdfheute.de/sport/wintersport/skispringen-weltcup-agnes-reisch-100.html",
-    "published_at": "2026-12-19",
-    "added_at": "2026-12-20"
+    "date": "2026-12-21",
+    "headline": "Wiener KI-Modell verbessert die Vorhersage von Krankheitsrisiken",
+    "summary": "Ein Team um die Medizinerin Katharina Ledebur vom Complexity Science Hub in Wien hat ein KI-Modell vorgestellt, das Gesundheitsrisiken besser abschätzt als der gängige Index für Begleiterkrankungen. Es berücksichtigt nicht nur, welche Vorerkrankungen ein Mensch hat, sondern auch, in welcher Reihenfolge und wie schnell sie aufgetreten sind. Grundlage waren österreichweite Krankenhausdaten von 7,4 Millionen Menschen. So erkennt das Modell auch unter Menschen mit ähnlichem klassischem Index jene, die stärker gefährdet sind. Ambulante Behandlungen, Medikamente, Laborwerte und Lebensstil konnten noch nicht einbezogen werden – mit ihnen ließen sich die Vorhersagen möglicherweise weiter verbessern.",
+    "why_positive": "Wer gefährdete Menschen genauer erkennt, kann sie gezielter versorgen. Die Studie zeigt, dass sich dafür schon vorhandene Krankenhausdaten besser nutzen lassen.",
+    "category": "Gesundheit",
+    "category_key": "gesundheit",
+    "source_name": "wien.orf.at",
+    "source_url": "https://wien.orf.at/stories/3384246/",
+    "published_at": "2026-12-18",
+    "added_at": "2026-12-21"
   },
   "archive": [
+    {
+      "date": "2026-12-20",
+      "headline": "Skispringerin Agnes Reisch fliegt in Engelberg auf Platz zwei",
+      "summary": "Skispringerin Agnes Reisch hat beim ersten Einzelweltcup der Frauen im schweizerischen Engelberg den zweiten Platz belegt. Mit Sprüngen auf 133,0 und 123,5 Meter – der zweite bei starkem Rückenwind – kam die 27-Jährige aus dem Allgäu auf 269,5 Punkte. Sie egalisierte damit ihr bestes Weltcup-Ergebnis und holte das beste deutsche Saisonergebnis. Es ist bereits ihr zweiter Podestplatz in diesem Winter, nachdem sie Ende November in Hinzenbach Dritte geworden war. Es siegte die Japanerin Nozomi Maruyama vor Reisch und der Slowenin Nika Prevc.",
+      "why_positive": "Neun Tage vor dem Start der Vierschanzentournee in Oberstdorf zeigt Agnes Reisch starke Form und macht als klare deutsche Nummer eins Hoffnung auf weitere Erfolge.",
+      "category": "Sport",
+      "category_key": "sport",
+      "source_name": "zdfheute.de",
+      "source_url": "https://www.zdfheute.de/sport/wintersport/skispringen-weltcup-agnes-reisch-100.html",
+      "published_at": "2026-12-19",
+      "added_at": "2026-12-20"
+    },
     {
       "date": "2026-12-19",
       "headline": "Fit mit 98 Jahren: Brite schafft 25 Liegestütze am Stück – Weltrekord",
