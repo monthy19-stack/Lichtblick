@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-21"
+    "updated_at": "2026-12-22"
   },
   "current": {
-    "date": "2026-12-21",
-    "headline": "Wiener KI-Modell verbessert die Vorhersage von Krankheitsrisiken",
-    "summary": "Ein Team um die Medizinerin Katharina Ledebur vom Complexity Science Hub in Wien hat ein KI-Modell vorgestellt, das Gesundheitsrisiken besser abschätzt als der gängige Index für Begleiterkrankungen. Es berücksichtigt nicht nur, welche Vorerkrankungen ein Mensch hat, sondern auch, in welcher Reihenfolge und wie schnell sie aufgetreten sind. Grundlage waren österreichweite Krankenhausdaten von 7,4 Millionen Menschen. So erkennt das Modell auch unter Menschen mit ähnlichem klassischem Index jene, die stärker gefährdet sind. Ambulante Behandlungen, Medikamente, Laborwerte und Lebensstil konnten noch nicht einbezogen werden – mit ihnen ließen sich die Vorhersagen möglicherweise weiter verbessern.",
-    "why_positive": "Wer gefährdete Menschen genauer erkennt, kann sie gezielter versorgen. Die Studie zeigt, dass sich dafür schon vorhandene Krankenhausdaten besser nutzen lassen.",
-    "category": "Gesundheit",
-    "category_key": "gesundheit",
-    "source_name": "wien.orf.at",
-    "source_url": "https://wien.orf.at/stories/3384246/",
-    "published_at": "2026-12-18",
-    "added_at": "2026-12-21"
+    "date": "2026-12-22",
+    "headline": "KI hilft, alkoholfreie Getränke geschmacklich näher ans Original zu bringen",
+    "summary": "Ein belgisches Forschungsteam aus Leuven hat mit maschinellem Lernen nach natürlichen Zutaten gesucht, die Geschmack und Mundgefühl von Alkohol nachahmen können. Die KI analysierte dafür mehr als 300 chemische und sensorische Merkmale. Vorgeschlagen wurden etwa Piperin aus schwarzem Pfeffer und Nicotinsäure für ein wärmendes Gefühl, Dextrine und Glycerin für mehr Körper sowie Aromastoffe für den typischen Duft. Bei alkoholfreiem Bier und Gin Tonic fanden Testpersonen die Getränke danach näher am Original, bei Wein waren die Ergebnisse je nach Sorte unterschiedlich. Ein Universalrezept gibt es noch nicht, die Studie liefert aber erste vielversprechende Kombinationen.",
+    "why_positive": "Alkoholfreie Getränke werden beliebter, und je besser sie schmecken, desto leichter fällt der Verzicht auf Alkohol. Die Forschung zeigt einen neuen Weg, sie gezielt zu verbessern.",
+    "category": "Wissenschaft",
+    "category_key": "wissenschaft",
+    "source_name": "science.orf.at",
+    "source_url": "https://science.orf.at/stories/3238709/",
+    "published_at": "2026-12-19",
+    "added_at": "2026-12-22"
   },
   "archive": [
+    {
+      "date": "2026-12-21",
+      "headline": "Wiener KI-Modell verbessert die Vorhersage von Krankheitsrisiken",
+      "summary": "Ein Team um die Medizinerin Katharina Ledebur vom Complexity Science Hub in Wien hat ein KI-Modell vorgestellt, das Gesundheitsrisiken besser abschätzt als der gängige Index für Begleiterkrankungen. Es berücksichtigt nicht nur, welche Vorerkrankungen ein Mensch hat, sondern auch, in welcher Reihenfolge und wie schnell sie aufgetreten sind. Grundlage waren österreichweite Krankenhausdaten von 7,4 Millionen Menschen. So erkennt das Modell auch unter Menschen mit ähnlichem klassischem Index jene, die stärker gefährdet sind. Ambulante Behandlungen, Medikamente, Laborwerte und Lebensstil konnten noch nicht einbezogen werden – mit ihnen ließen sich die Vorhersagen möglicherweise weiter verbessern.",
+      "why_positive": "Wer gefährdete Menschen genauer erkennt, kann sie gezielter versorgen. Die Studie zeigt, dass sich dafür schon vorhandene Krankenhausdaten besser nutzen lassen.",
+      "category": "Gesundheit",
+      "category_key": "gesundheit",
+      "source_name": "wien.orf.at",
+      "source_url": "https://wien.orf.at/stories/3384246/",
+      "published_at": "2026-12-18",
+      "added_at": "2026-12-21"
+    },
     {
       "date": "2026-12-20",
       "headline": "Skispringerin Agnes Reisch fliegt in Engelberg auf Platz zwei",
