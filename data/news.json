@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-22"
+    "updated_at": "2026-12-23"
   },
   "current": {
-    "date": "2026-12-22",
-    "headline": "KI hilft, alkoholfreie Getränke geschmacklich näher ans Original zu bringen",
-    "summary": "Ein belgisches Forschungsteam aus Leuven hat mit maschinellem Lernen nach natürlichen Zutaten gesucht, die Geschmack und Mundgefühl von Alkohol nachahmen können. Die KI analysierte dafür mehr als 300 chemische und sensorische Merkmale. Vorgeschlagen wurden etwa Piperin aus schwarzem Pfeffer und Nicotinsäure für ein wärmendes Gefühl, Dextrine und Glycerin für mehr Körper sowie Aromastoffe für den typischen Duft. Bei alkoholfreiem Bier und Gin Tonic fanden Testpersonen die Getränke danach näher am Original, bei Wein waren die Ergebnisse je nach Sorte unterschiedlich. Ein Universalrezept gibt es noch nicht, die Studie liefert aber erste vielversprechende Kombinationen.",
-    "why_positive": "Alkoholfreie Getränke werden beliebter, und je besser sie schmecken, desto leichter fällt der Verzicht auf Alkohol. Die Forschung zeigt einen neuen Weg, sie gezielt zu verbessern.",
-    "category": "Wissenschaft",
-    "category_key": "wissenschaft",
-    "source_name": "science.orf.at",
-    "source_url": "https://science.orf.at/stories/3238709/",
-    "published_at": "2026-12-19",
-    "added_at": "2026-12-22"
+    "date": "2026-12-23",
+    "headline": "Raumfahrt-Meilenstein: Erstmals beide Stufen einer Starship-Rakete wieder aufgefangen",
+    "summary": "Beim 16. Testflug der Starship-Rakete sind erstmals sowohl die untere Stufe als auch das Raumschiff planmäßig zurückgekehrt. Der 72 Meter lange Super-Heavy-Booster wurde kurz nach dem Start in Texas von den Greifarmen des Startturms aufgefangen. Das 52 Meter lange Raumschiff umrundete die Erde 14 Mal in rund 22 Stunden und wurde nach seiner Rückkehr ebenfalls vom Turm gefangen. Beim vorigen Testflug im November war das nur mit dem Raumschiff gelungen.",
+    "why_positive": "Wiederverwendbare Raketen können Raumfahrt deutlich günstiger machen und häufigere Starts ermöglichen. Die NASA will mit dem System künftig Astronautinnen und Astronauten zum Mond bringen.",
+    "category": "Technologie",
+    "category_key": "technologie",
+    "source_name": "zdfheute.de",
+    "source_url": "https://www.zdfheute.de/wirtschaft/unternehmen/spacex-starship-rakete-102.html",
+    "published_at": "2026-12-22",
+    "added_at": "2026-12-23"
   },
   "archive": [
+    {
+      "date": "2026-12-22",
+      "headline": "KI hilft, alkoholfreie Getränke geschmacklich näher ans Original zu bringen",
+      "summary": "Ein belgisches Forschungsteam aus Leuven hat mit maschinellem Lernen nach natürlichen Zutaten gesucht, die Geschmack und Mundgefühl von Alkohol nachahmen können. Die KI analysierte dafür mehr als 300 chemische und sensorische Merkmale. Vorgeschlagen wurden etwa Piperin aus schwarzem Pfeffer und Nicotinsäure für ein wärmendes Gefühl, Dextrine und Glycerin für mehr Körper sowie Aromastoffe für den typischen Duft. Bei alkoholfreiem Bier und Gin Tonic fanden Testpersonen die Getränke danach näher am Original, bei Wein waren die Ergebnisse je nach Sorte unterschiedlich. Ein Universalrezept gibt es noch nicht, die Studie liefert aber erste vielversprechende Kombinationen.",
+      "why_positive": "Alkoholfreie Getränke werden beliebter, und je besser sie schmecken, desto leichter fällt der Verzicht auf Alkohol. Die Forschung zeigt einen neuen Weg, sie gezielt zu verbessern.",
+      "category": "Wissenschaft",
+      "category_key": "wissenschaft",
+      "source_name": "science.orf.at",
+      "source_url": "https://science.orf.at/stories/3238709/",
+      "published_at": "2026-12-19",
+      "added_at": "2026-12-22"
+    },
     {
       "date": "2026-12-21",
       "headline": "Wiener KI-Modell verbessert die Vorhersage von Krankheitsrisiken",
