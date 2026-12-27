@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-26"
+    "updated_at": "2026-12-27"
   },
   "current": {
-    "date": "2026-12-26",
-    "headline": "„Webb“-Teleskop findet Hinweise auf die allerersten Sterne des Universums",
-    "summary": "Mit dem James-Webb-Weltraumteleskop haben Astronominnen und Astronomen Hinweise auf die frühesten Sterne des Universums gefunden, die sogenannten Population-III-Sterne. Untersucht wurde eine Region nahe der Galaxie GN-z11, die schon etwa 440 Millionen Jahre nach dem Urknall existierte. Im Licht dieser „Hebe“ getauften Region fanden die Teams Wasserstoff und Helium, aber keine Spuren schwererer Elemente wie Sauerstoff – genau so, wie es die Theorie für die ersten Sterne erwartet. Beteiligt waren Teams um Hannah Übler vom Max-Planck-Institut für extraterrestrische Physik in Garching und um Roberto Maiolino von der University of Cambridge. Bisher kannte man solche Sterne nur aus Theorie und Computersimulationen.",
-    "why_positive": "Die Beobachtung bringt die Forschung einem jahrzehntelang gesuchten Blick auf die Anfänge des Kosmos näher und stützt bewährte Theorien zur Entstehung des Universums.",
-    "category": "Wissenschaft",
-    "category_key": "wissenschaft",
-    "source_name": "science.orf.at",
-    "source_url": "https://science.orf.at/stories/3238803/",
-    "published_at": "2026-12-23",
-    "added_at": "2026-12-26"
+    "date": "2026-12-27",
+    "headline": "Kurz vor Weihnachten: Seltenes Zwergflusspferd im Zoo von Richmond geboren",
+    "summary": "Im Metro Richmond Zoo im US-Bundesstaat Virginia ist am 21. Dezember ein Zwergflusspferd zur Welt gekommen. Bei der ersten Untersuchung wog das Jungtier 13 Pfund, also rund sechs Kilogramm. Seine Eltern heißen Iris und Corwin. Seine große Schwester Poppy wurde im Dezember 2024 im selben Zoo geboren und lebt inzwischen selbstständig. Einen Namen hat das Jungtier noch nicht. Wann Besucherinnen und Besucher Mutter und Kind sehen können, will der Zoo noch bekanntgeben.",
+    "why_positive": "Zwergflusspferde sind stark gefährdet, in freier Wildbahn leben nach Angaben des Zoos weniger als 2500 Tiere. Jede gesunde Geburt ist deshalb ein kleiner Gewinn für den Erhalt dieser Art.",
+    "category": "Tiere & Natur",
+    "category_key": "tiere",
+    "source_name": "abcnews.com",
+    "source_url": "https://abcnews.com/US/pygmy-hippo-poppy-gets-new-baby-brother-christmas/story?id=139171200",
+    "published_at": "2026-12-24",
+    "added_at": "2026-12-27"
   },
   "archive": [
+    {
+      "date": "2026-12-26",
+      "headline": "„Webb“-Teleskop findet Hinweise auf die allerersten Sterne des Universums",
+      "summary": "Mit dem James-Webb-Weltraumteleskop haben Astronominnen und Astronomen Hinweise auf die frühesten Sterne des Universums gefunden, die sogenannten Population-III-Sterne. Untersucht wurde eine Region nahe der Galaxie GN-z11, die schon etwa 440 Millionen Jahre nach dem Urknall existierte. Im Licht dieser „Hebe“ getauften Region fanden die Teams Wasserstoff und Helium, aber keine Spuren schwererer Elemente wie Sauerstoff – genau so, wie es die Theorie für die ersten Sterne erwartet. Beteiligt waren Teams um Hannah Übler vom Max-Planck-Institut für extraterrestrische Physik in Garching und um Roberto Maiolino von der University of Cambridge. Bisher kannte man solche Sterne nur aus Theorie und Computersimulationen.",
+      "why_positive": "Die Beobachtung bringt die Forschung einem jahrzehntelang gesuchten Blick auf die Anfänge des Kosmos näher und stützt bewährte Theorien zur Entstehung des Universums.",
+      "category": "Wissenschaft",
+      "category_key": "wissenschaft",
+      "source_name": "science.orf.at",
+      "source_url": "https://science.orf.at/stories/3238803/",
+      "published_at": "2026-12-23",
+      "added_at": "2026-12-26"
+    },
     {
       "date": "2026-12-25",
       "headline": "Rettung vor Weihnachten: 26 Bergleute aus überfluteter Goldmine in Bolivien befreit",
