@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-27"
+    "updated_at": "2026-12-28"
   },
   "current": {
-    "date": "2026-12-27",
-    "headline": "Kurz vor Weihnachten: Seltenes Zwergflusspferd im Zoo von Richmond geboren",
-    "summary": "Im Metro Richmond Zoo im US-Bundesstaat Virginia ist am 21. Dezember ein Zwergflusspferd zur Welt gekommen. Bei der ersten Untersuchung wog das Jungtier 13 Pfund, also rund sechs Kilogramm. Seine Eltern heißen Iris und Corwin. Seine große Schwester Poppy wurde im Dezember 2024 im selben Zoo geboren und lebt inzwischen selbstständig. Einen Namen hat das Jungtier noch nicht. Wann Besucherinnen und Besucher Mutter und Kind sehen können, will der Zoo noch bekanntgeben.",
-    "why_positive": "Zwergflusspferde sind stark gefährdet, in freier Wildbahn leben nach Angaben des Zoos weniger als 2500 Tiere. Jede gesunde Geburt ist deshalb ein kleiner Gewinn für den Erhalt dieser Art.",
-    "category": "Tiere & Natur",
-    "category_key": "tiere",
-    "source_name": "abcnews.com",
-    "source_url": "https://abcnews.com/US/pygmy-hippo-poppy-gets-new-baby-brother-christmas/story?id=139171200",
-    "published_at": "2026-12-24",
-    "added_at": "2026-12-27"
+    "date": "2026-12-28",
+    "headline": "Weihnachtsmann auf Rastplätzen: Ex-Lkw-Fahrer beschenkt Fernfahrer an der A1",
+    "summary": "Jörg Ballsieper aus Haidershofen im Bezirk Amstetten war am Christtag als Weihnachtsmann auf den Rastplätzen der Westautobahn unterwegs und hat Lkw-Fahrern Geschenke gebracht, die die Feiertage fern von zu Hause verbringen. Der 57-Jährige war selbst 29 Jahre lang Berufskraftfahrer, bis ihn 2017 ein Arbeitsunfall teilweise querschnittgelähmt machte; inzwischen kann er wieder kurze Strecken gehen. Seine Aktion „Geist der Weihnacht“ begann 2018 mit 50 Geschenksackerl, heuer hatte er rund 450 Packerl vorbereitet. Die Waren spenden Firmen, Transport und Lagerung bezahlt er selbst. Ziel ist, den Fahrern zu zeigen, dass sie nicht vergessen sind.",
+    "why_positive": "Ein Mann, der selbst einen schweren Schicksalsschlag erlebt hat, schenkt Menschen Aufmerksamkeit, die zu Weihnachten oft übersehen werden. Aus einer kleinen Idee ist über die Jahre eine Aktion geworden, die Hunderte Fahrer erreicht.",
+    "category": "Gesellschaft",
+    "category_key": "gesellschaft",
+    "source_name": "noe.orf.at",
+    "source_url": "https://noe.orf.at/stories/3385098/",
+    "published_at": "2026-12-26",
+    "added_at": "2026-12-28"
   },
   "archive": [
+    {
+      "date": "2026-12-27",
+      "headline": "Kurz vor Weihnachten: Seltenes Zwergflusspferd im Zoo von Richmond geboren",
+      "summary": "Im Metro Richmond Zoo im US-Bundesstaat Virginia ist am 21. Dezember ein Zwergflusspferd zur Welt gekommen. Bei der ersten Untersuchung wog das Jungtier 13 Pfund, also rund sechs Kilogramm. Seine Eltern heißen Iris und Corwin. Seine große Schwester Poppy wurde im Dezember 2024 im selben Zoo geboren und lebt inzwischen selbstständig. Einen Namen hat das Jungtier noch nicht. Wann Besucherinnen und Besucher Mutter und Kind sehen können, will der Zoo noch bekanntgeben.",
+      "why_positive": "Zwergflusspferde sind stark gefährdet, in freier Wildbahn leben nach Angaben des Zoos weniger als 2500 Tiere. Jede gesunde Geburt ist deshalb ein kleiner Gewinn für den Erhalt dieser Art.",
+      "category": "Tiere & Natur",
+      "category_key": "tiere",
+      "source_name": "abcnews.com",
+      "source_url": "https://abcnews.com/US/pygmy-hippo-poppy-gets-new-baby-brother-christmas/story?id=139171200",
+      "published_at": "2026-12-24",
+      "added_at": "2026-12-27"
+    },
     {
       "date": "2026-12-26",
       "headline": "„Webb“-Teleskop findet Hinweise auf die allerersten Sterne des Universums",
