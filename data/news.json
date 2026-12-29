@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-28"
+    "updated_at": "2026-12-29"
   },
   "current": {
-    "date": "2026-12-28",
-    "headline": "Weihnachtsmann auf Rastplätzen: Ex-Lkw-Fahrer beschenkt Fernfahrer an der A1",
-    "summary": "Jörg Ballsieper aus Haidershofen im Bezirk Amstetten war am Christtag als Weihnachtsmann auf den Rastplätzen der Westautobahn unterwegs und hat Lkw-Fahrern Geschenke gebracht, die die Feiertage fern von zu Hause verbringen. Der 57-Jährige war selbst 29 Jahre lang Berufskraftfahrer, bis ihn 2017 ein Arbeitsunfall teilweise querschnittgelähmt machte; inzwischen kann er wieder kurze Strecken gehen. Seine Aktion „Geist der Weihnacht“ begann 2018 mit 50 Geschenksackerl, heuer hatte er rund 450 Packerl vorbereitet. Die Waren spenden Firmen, Transport und Lagerung bezahlt er selbst. Ziel ist, den Fahrern zu zeigen, dass sie nicht vergessen sind.",
-    "why_positive": "Ein Mann, der selbst einen schweren Schicksalsschlag erlebt hat, schenkt Menschen Aufmerksamkeit, die zu Weihnachten oft übersehen werden. Aus einer kleinen Idee ist über die Jahre eine Aktion geworden, die Hunderte Fahrer erreicht.",
-    "category": "Gesellschaft",
-    "category_key": "gesellschaft",
-    "source_name": "noe.orf.at",
-    "source_url": "https://noe.orf.at/stories/3385098/",
-    "published_at": "2026-12-26",
-    "added_at": "2026-12-28"
+    "date": "2026-12-29",
+    "headline": "Historische Premiere: Erstes Frauen-Springen der Vierschanzentournee in Oberstdorf",
+    "summary": "In Oberstdorf fand am Montag das erste Frauen-Springen in der Geschichte der Vierschanzentournee statt. Vor 15.000 Fans gewann die Norwegerin Eirin Maria Kvandal vor Nika Prevc aus Slowenien und der Japanerin Nozomi Maruyama; beste Deutsche wurde Selina Freitag auf Platz fünf. Die Premiere war mehrmals verschoben worden, unter anderem wegen fehlender Flutlichtanlage in Innsbruck. Nun springen die Frauen wie die Männer an allen vier Stationen: Oberstdorf, Garmisch-Partenkirchen, Innsbruck und Bischofshofen. Olympiasiegerin Carina Vogt nannte die Tournee einen Kindheitstraum einer ganzen Generation von Skispringerinnen.",
+    "why_positive": "Nach jahrelangem Warten bekommen Skispringerinnen endlich ihre eigene Bühne beim traditionsreichsten Wettbewerb ihres Sports. Das ist ein sichtbarer Schritt zu mehr Gleichberechtigung im Spitzensport.",
+    "category": "Sport",
+    "category_key": "sport",
+    "source_name": "zdfheute.de",
+    "source_url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-frauen-oberstdorf-100.html",
+    "published_at": "2026-12-28",
+    "added_at": "2026-12-29"
   },
   "archive": [
+    {
+      "date": "2026-12-28",
+      "headline": "Weihnachtsmann auf Rastplätzen: Ex-Lkw-Fahrer beschenkt Fernfahrer an der A1",
+      "summary": "Jörg Ballsieper aus Haidershofen im Bezirk Amstetten war am Christtag als Weihnachtsmann auf den Rastplätzen der Westautobahn unterwegs und hat Lkw-Fahrern Geschenke gebracht, die die Feiertage fern von zu Hause verbringen. Der 57-Jährige war selbst 29 Jahre lang Berufskraftfahrer, bis ihn 2017 ein Arbeitsunfall teilweise querschnittgelähmt machte; inzwischen kann er wieder kurze Strecken gehen. Seine Aktion „Geist der Weihnacht“ begann 2018 mit 50 Geschenksackerl, heuer hatte er rund 450 Packerl vorbereitet. Die Waren spenden Firmen, Transport und Lagerung bezahlt er selbst. Ziel ist, den Fahrern zu zeigen, dass sie nicht vergessen sind.",
+      "why_positive": "Ein Mann, der selbst einen schweren Schicksalsschlag erlebt hat, schenkt Menschen Aufmerksamkeit, die zu Weihnachten oft übersehen werden. Aus einer kleinen Idee ist über die Jahre eine Aktion geworden, die Hunderte Fahrer erreicht.",
+      "category": "Gesellschaft",
+      "category_key": "gesellschaft",
+      "source_name": "noe.orf.at",
+      "source_url": "https://noe.orf.at/stories/3385098/",
+      "published_at": "2026-12-26",
+      "added_at": "2026-12-28"
+    },
     {
       "date": "2026-12-27",
       "headline": "Kurz vor Weihnachten: Seltenes Zwergflusspferd im Zoo von Richmond geboren",
