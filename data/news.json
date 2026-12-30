@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-29"
+    "updated_at": "2026-12-30"
   },
   "current": {
-    "date": "2026-12-29",
-    "headline": "Historische Premiere: Erstes Frauen-Springen der Vierschanzentournee in Oberstdorf",
-    "summary": "In Oberstdorf fand am Montag das erste Frauen-Springen in der Geschichte der Vierschanzentournee statt. Vor 15.000 Fans gewann die Norwegerin Eirin Maria Kvandal vor Nika Prevc aus Slowenien und der Japanerin Nozomi Maruyama; beste Deutsche wurde Selina Freitag auf Platz fünf. Die Premiere war mehrmals verschoben worden, unter anderem wegen fehlender Flutlichtanlage in Innsbruck. Nun springen die Frauen wie die Männer an allen vier Stationen: Oberstdorf, Garmisch-Partenkirchen, Innsbruck und Bischofshofen. Olympiasiegerin Carina Vogt nannte die Tournee einen Kindheitstraum einer ganzen Generation von Skispringerinnen.",
-    "why_positive": "Nach jahrelangem Warten bekommen Skispringerinnen endlich ihre eigene Bühne beim traditionsreichsten Wettbewerb ihres Sports. Das ist ein sichtbarer Schritt zu mehr Gleichberechtigung im Spitzensport.",
-    "category": "Sport",
-    "category_key": "sport",
-    "source_name": "zdfheute.de",
-    "source_url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-frauen-oberstdorf-100.html",
-    "published_at": "2026-12-28",
-    "added_at": "2026-12-29"
+    "date": "2026-12-30",
+    "headline": "Rettung über den Dächern: Feuerwehr befreit Kater Timmy aus der Regenrinne",
+    "summary": "In der Nacht auf Dienstag ist ein eineinhalb Jahre alter Kater namens Timmy in der Villacher Innenstadt aus dem Fenster einer Dachgeschosswohnung geklettert und in rund zehn Metern Höhe in einer Dachrinne stecken geblieben. Kurz vor 2.30 Uhr alarmierte seine Besitzerin die Hauptfeuerwache Villach. Weil die Drehleiter in der engen Lederergasse nicht eingesetzt werden konnte, stieg Löschmeister Markus Abuja durch ein Fenster aufs Dach, gesichert von Spezialkräften für Absturzsicherung. Mit Geduld und Fingerspitzengefühl beruhigte er das verängstigte Tier und befreite es. Timmy blieb unverletzt und ist wieder bei seiner Besitzerin.",
+    "why_positive": "Mitten in der Nacht haben Feuerwehrleute viel Mühe und Können aufgebracht, um ein kleines Tier aus einer gefährlichen Lage zu retten – und der Kater ist wohlbehalten wieder zu Hause.",
+    "category": "Tiere & Natur",
+    "category_key": "tiere",
+    "source_name": "kaernten.orf.at",
+    "source_url": "https://kaernten.orf.at/stories/3385407/",
+    "published_at": "2026-12-29",
+    "added_at": "2026-12-30"
   },
   "archive": [
+    {
+      "date": "2026-12-29",
+      "headline": "Historische Premiere: Erstes Frauen-Springen der Vierschanzentournee in Oberstdorf",
+      "summary": "In Oberstdorf fand am Montag das erste Frauen-Springen in der Geschichte der Vierschanzentournee statt. Vor 15.000 Fans gewann die Norwegerin Eirin Maria Kvandal vor Nika Prevc aus Slowenien und der Japanerin Nozomi Maruyama; beste Deutsche wurde Selina Freitag auf Platz fünf. Die Premiere war mehrmals verschoben worden, unter anderem wegen fehlender Flutlichtanlage in Innsbruck. Nun springen die Frauen wie die Männer an allen vier Stationen: Oberstdorf, Garmisch-Partenkirchen, Innsbruck und Bischofshofen. Olympiasiegerin Carina Vogt nannte die Tournee einen Kindheitstraum einer ganzen Generation von Skispringerinnen.",
+      "why_positive": "Nach jahrelangem Warten bekommen Skispringerinnen endlich ihre eigene Bühne beim traditionsreichsten Wettbewerb ihres Sports. Das ist ein sichtbarer Schritt zu mehr Gleichberechtigung im Spitzensport.",
+      "category": "Sport",
+      "category_key": "sport",
+      "source_name": "zdfheute.de",
+      "source_url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-frauen-oberstdorf-100.html",
+      "published_at": "2026-12-28",
+      "added_at": "2026-12-29"
+    },
     {
       "date": "2026-12-28",
       "headline": "Weihnachtsmann auf Rastplätzen: Ex-Lkw-Fahrer beschenkt Fernfahrer an der A1",
