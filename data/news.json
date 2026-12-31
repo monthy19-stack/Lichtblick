@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-30"
+    "updated_at": "2026-12-31"
   },
   "current": {
-    "date": "2026-12-30",
-    "headline": "Rettung über den Dächern: Feuerwehr befreit Kater Timmy aus der Regenrinne",
-    "summary": "In der Nacht auf Dienstag ist ein eineinhalb Jahre alter Kater namens Timmy in der Villacher Innenstadt aus dem Fenster einer Dachgeschosswohnung geklettert und in rund zehn Metern Höhe in einer Dachrinne stecken geblieben. Kurz vor 2.30 Uhr alarmierte seine Besitzerin die Hauptfeuerwache Villach. Weil die Drehleiter in der engen Lederergasse nicht eingesetzt werden konnte, stieg Löschmeister Markus Abuja durch ein Fenster aufs Dach, gesichert von Spezialkräften für Absturzsicherung. Mit Geduld und Fingerspitzengefühl beruhigte er das verängstigte Tier und befreite es. Timmy blieb unverletzt und ist wieder bei seiner Besitzerin.",
-    "why_positive": "Mitten in der Nacht haben Feuerwehrleute viel Mühe und Können aufgebracht, um ein kleines Tier aus einer gefährlichen Lage zu retten – und der Kater ist wohlbehalten wieder zu Hause.",
-    "category": "Tiere & Natur",
-    "category_key": "tiere",
-    "source_name": "kaernten.orf.at",
-    "source_url": "https://kaernten.orf.at/stories/3385407/",
+    "date": "2026-12-31",
+    "headline": "Erste Hilfe auf dem Schlachtfeld: Wanderameisen versorgen verletzte Artgenossinnen",
+    "summary": "Biologen der Universität Würzburg haben bei der lateinamerikanischen Wanderameise Eciton burchellii beobachtet, dass verletzte Tiere direkt am Ort des Geschehens versorgt werden. Verletzte Ameisen rollen sich ein, Nestgenossinnen kommen herbei, reinigen die Wunden und lecken sie minutenlang. Dadurch steigt die Überlebensrate der Verletzten deutlich, und nach der Heilung ziehen sie wieder mit auf Beutezüge. Im Nest werden die Wunden zusätzlich mit desinfizierenden Sekreten behandelt. Laut dem Modell der Forschenden würde die Kolonie ohne diese Wundpflege um 32 Prozent langsamer wachsen.",
+    "why_positive": "Die Studie zeigt erstmals, dass Ameisen schon auf dem Schlachtfeld Erste Hilfe leisten – und dass sich Fürsorge für Einzelne selbst in riesigen Kolonien lohnt. Die Forschenden sehen darin auch Anregungen für die Wundheilung beim Menschen.",
+    "category": "Wissenschaft",
+    "category_key": "wissenschaft",
+    "source_name": "science.orf.at",
+    "source_url": "https://science.orf.at/stories/3238848/",
     "published_at": "2026-12-29",
-    "added_at": "2026-12-30"
+    "added_at": "2026-12-31"
   },
   "archive": [
+    {
+      "date": "2026-12-30",
+      "headline": "Rettung über den Dächern: Feuerwehr befreit Kater Timmy aus der Regenrinne",
+      "summary": "In der Nacht auf Dienstag ist ein eineinhalb Jahre alter Kater namens Timmy in der Villacher Innenstadt aus dem Fenster einer Dachgeschosswohnung geklettert und in rund zehn Metern Höhe in einer Dachrinne stecken geblieben. Kurz vor 2.30 Uhr alarmierte seine Besitzerin die Hauptfeuerwache Villach. Weil die Drehleiter in der engen Lederergasse nicht eingesetzt werden konnte, stieg Löschmeister Markus Abuja durch ein Fenster aufs Dach, gesichert von Spezialkräften für Absturzsicherung. Mit Geduld und Fingerspitzengefühl beruhigte er das verängstigte Tier und befreite es. Timmy blieb unverletzt und ist wieder bei seiner Besitzerin.",
+      "why_positive": "Mitten in der Nacht haben Feuerwehrleute viel Mühe und Können aufgebracht, um ein kleines Tier aus einer gefährlichen Lage zu retten – und der Kater ist wohlbehalten wieder zu Hause.",
+      "category": "Tiere & Natur",
+      "category_key": "tiere",
+      "source_name": "kaernten.orf.at",
+      "source_url": "https://kaernten.orf.at/stories/3385407/",
+      "published_at": "2026-12-29",
+      "added_at": "2026-12-30"
+    },
     {
       "date": "2026-12-29",
       "headline": "Historische Premiere: Erstes Frauen-Springen der Vierschanzentournee in Oberstdorf",
