@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2026-12-31"
+    "updated_at": "2027-01-01"
   },
   "current": {
-    "date": "2026-12-31",
-    "headline": "Erste Hilfe auf dem Schlachtfeld: Wanderameisen versorgen verletzte Artgenossinnen",
-    "summary": "Biologen der Universität Würzburg haben bei der lateinamerikanischen Wanderameise Eciton burchellii beobachtet, dass verletzte Tiere direkt am Ort des Geschehens versorgt werden. Verletzte Ameisen rollen sich ein, Nestgenossinnen kommen herbei, reinigen die Wunden und lecken sie minutenlang. Dadurch steigt die Überlebensrate der Verletzten deutlich, und nach der Heilung ziehen sie wieder mit auf Beutezüge. Im Nest werden die Wunden zusätzlich mit desinfizierenden Sekreten behandelt. Laut dem Modell der Forschenden würde die Kolonie ohne diese Wundpflege um 32 Prozent langsamer wachsen.",
-    "why_positive": "Die Studie zeigt erstmals, dass Ameisen schon auf dem Schlachtfeld Erste Hilfe leisten – und dass sich Fürsorge für Einzelne selbst in riesigen Kolonien lohnt. Die Forschenden sehen darin auch Anregungen für die Wundheilung beim Menschen.",
-    "category": "Wissenschaft",
-    "category_key": "wissenschaft",
+    "date": "2027-01-01",
+    "headline": "Größtes Teleskop der Welt: Kamera des „Extremely Large Telescope“ sieht erstmals Licht",
+    "summary": "Die Hochleistungskamera MICADO für das „Extremely Large Telescope“ (ELT) hat im Labor erstmals Licht aufgefangen – noch von einer Testquelle, nicht von Sternen. Das Instrument soll so empfindlich sein wie das James-Webb-Weltraumteleskop, aber sechsmal feinere Details auflösen. Entwickelt wird es unter Leitung des Max-Planck-Instituts für extraterrestrische Physik in München, mit Beiträgen von fünf österreichischen Einrichtungen, darunter die Universitäten Wien, Innsbruck und Linz. Das ELT entsteht in der chilenischen Atacama-Wüste, sein Hauptspiegel misst 39 Meter. Ab 2030 soll das Teleskop wissenschaftlich arbeiten.",
+    "why_positive": "Ein wichtiger Meilenstein für ein großes internationales Forschungsprojekt: Das Teleskop soll künftig ferne Galaxien, Exoplaneten und das Schwarze Loch im Zentrum der Milchstraße so genau beobachten wie nie zuvor.",
+    "category": "Technologie",
+    "category_key": "technologie",
     "source_name": "science.orf.at",
-    "source_url": "https://science.orf.at/stories/3238848/",
-    "published_at": "2026-12-29",
-    "added_at": "2026-12-31"
+    "source_url": "https://science.orf.at/stories/3238863/",
+    "published_at": "2026-12-30",
+    "added_at": "2027-01-01"
   },
   "archive": [
+    {
+      "date": "2026-12-31",
+      "headline": "Erste Hilfe auf dem Schlachtfeld: Wanderameisen versorgen verletzte Artgenossinnen",
+      "summary": "Biologen der Universität Würzburg haben bei der lateinamerikanischen Wanderameise Eciton burchellii beobachtet, dass verletzte Tiere direkt am Ort des Geschehens versorgt werden. Verletzte Ameisen rollen sich ein, Nestgenossinnen kommen herbei, reinigen die Wunden und lecken sie minutenlang. Dadurch steigt die Überlebensrate der Verletzten deutlich, und nach der Heilung ziehen sie wieder mit auf Beutezüge. Im Nest werden die Wunden zusätzlich mit desinfizierenden Sekreten behandelt. Laut dem Modell der Forschenden würde die Kolonie ohne diese Wundpflege um 32 Prozent langsamer wachsen.",
+      "why_positive": "Die Studie zeigt erstmals, dass Ameisen schon auf dem Schlachtfeld Erste Hilfe leisten – und dass sich Fürsorge für Einzelne selbst in riesigen Kolonien lohnt. Die Forschenden sehen darin auch Anregungen für die Wundheilung beim Menschen.",
+      "category": "Wissenschaft",
+      "category_key": "wissenschaft",
+      "source_name": "science.orf.at",
+      "source_url": "https://science.orf.at/stories/3238848/",
+      "published_at": "2026-12-29",
+      "added_at": "2026-12-31"
+    },
     {
       "date": "2026-12-30",
       "headline": "Rettung über den Dächern: Feuerwehr befreit Kater Timmy aus der Regenrinne",
