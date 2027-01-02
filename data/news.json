@@ -2,21 +2,33 @@
   "site": {
     "name": "Lichtblick",
     "tagline": "Die schönste Nachricht des Tages",
-    "updated_at": "2027-01-01"
+    "updated_at": "2027-01-02"
   },
   "current": {
-    "date": "2027-01-01",
-    "headline": "Größtes Teleskop der Welt: Kamera des „Extremely Large Telescope“ sieht erstmals Licht",
-    "summary": "Die Hochleistungskamera MICADO für das „Extremely Large Telescope“ (ELT) hat im Labor erstmals Licht aufgefangen – noch von einer Testquelle, nicht von Sternen. Das Instrument soll so empfindlich sein wie das James-Webb-Weltraumteleskop, aber sechsmal feinere Details auflösen. Entwickelt wird es unter Leitung des Max-Planck-Instituts für extraterrestrische Physik in München, mit Beiträgen von fünf österreichischen Einrichtungen, darunter die Universitäten Wien, Innsbruck und Linz. Das ELT entsteht in der chilenischen Atacama-Wüste, sein Hauptspiegel misst 39 Meter. Ab 2030 soll das Teleskop wissenschaftlich arbeiten.",
-    "why_positive": "Ein wichtiger Meilenstein für ein großes internationales Forschungsprojekt: Das Teleskop soll künftig ferne Galaxien, Exoplaneten und das Schwarze Loch im Zentrum der Milchstraße so genau beobachten wie nie zuvor.",
-    "category": "Technologie",
-    "category_key": "technologie",
-    "source_name": "science.orf.at",
-    "source_url": "https://science.orf.at/stories/3238863/",
-    "published_at": "2026-12-30",
-    "added_at": "2027-01-01"
+    "date": "2027-01-02",
+    "headline": "Willkommen, 2027: Wiens erstes Baby des Jahres heißt Baran",
+    "summary": "Das Wiener Neujahrsbaby 2027 ist ein Mädchen namens Baran. Sie kam am Neujahrstag um 0.52 Uhr in der Klinik Floridsdorf per ungeplantem Kaiserschnitt zur Welt, ist 54 Zentimeter groß und wiegt 4.110 Gramm. Baran teilt sich ihren Geburtstag mit ihrem Vater, die Familie ist glücklich und wohlauf. Etwa zwei Stunden später folgte David im Krankenhaus St. Josef in Hietzing. Österreichs erstes Baby des Jahres ist vorerst Melissa, die um 0.06 Uhr am Universitätsklinikum Salzburg geboren wurde – auch hier sind Mutter und Kind wohlauf.",
+    "why_positive": "Ein gesunder Start ins neue Jahr: Die ersten Babys von 2027 und ihre Familien sind wohlauf – ein schöner Anlass, das Jahr mit Zuversicht zu beginnen.",
+    "category": "Gesellschaft",
+    "category_key": "gesellschaft",
+    "source_name": "wien.orf.at",
+    "source_url": "https://wien.orf.at/stories/3385764/",
+    "published_at": "2027-01-01",
+    "added_at": "2027-01-02"
   },
   "archive": [
+    {
+      "date": "2027-01-01",
+      "headline": "Größtes Teleskop der Welt: Kamera des „Extremely Large Telescope“ sieht erstmals Licht",
+      "summary": "Die Hochleistungskamera MICADO für das „Extremely Large Telescope“ (ELT) hat im Labor erstmals Licht aufgefangen – noch von einer Testquelle, nicht von Sternen. Das Instrument soll so empfindlich sein wie das James-Webb-Weltraumteleskop, aber sechsmal feinere Details auflösen. Entwickelt wird es unter Leitung des Max-Planck-Instituts für extraterrestrische Physik in München, mit Beiträgen von fünf österreichischen Einrichtungen, darunter die Universitäten Wien, Innsbruck und Linz. Das ELT entsteht in der chilenischen Atacama-Wüste, sein Hauptspiegel misst 39 Meter. Ab 2030 soll das Teleskop wissenschaftlich arbeiten.",
+      "why_positive": "Ein wichtiger Meilenstein für ein großes internationales Forschungsprojekt: Das Teleskop soll künftig ferne Galaxien, Exoplaneten und das Schwarze Loch im Zentrum der Milchstraße so genau beobachten wie nie zuvor.",
+      "category": "Technologie",
+      "category_key": "technologie",
+      "source_name": "science.orf.at",
+      "source_url": "https://science.orf.at/stories/3238863/",
+      "published_at": "2026-12-30",
+      "added_at": "2027-01-01"
+    },
     {
       "date": "2026-12-31",
       "headline": "Erste Hilfe auf dem Schlachtfeld: Wanderameisen versorgen verletzte Artgenossinnen",
